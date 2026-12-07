@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:03:18.688Z",
+  "generated_at": "2026-12-07T18:46:08.628Z",
   "segments": [
     "MTD",
     "Q1",
@@ -1517,13 +1517,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 30240.59,
+          "revenue": 30215.22,
           "visits": 32,
-          "rpv": 945.02,
+          "rpv": 944.23,
           "rebooked_rate": 0.6875,
           "completed_rate": 0.2119,
           "days_worked": 4,
-          "rpd": 7560.15,
+          "rpd": 7553.8,
           "revenue_lm": 122241.66
         },
         {
@@ -1592,13 +1592,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": true,
-          "revenue": 27147.28,
+          "revenue": 27121.91,
           "visits": 26,
-          "rpv": 1044.13,
+          "rpv": 1043.15,
           "rebooked_rate": 0.9231,
           "completed_rate": 0.2131,
           "days_worked": 3,
-          "rpd": 9049.09,
+          "rpd": 9040.64,
           "revenue_lm": 73337.48
         },
         {
@@ -1697,13 +1697,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 22594.14,
+          "revenue": 22568.77,
           "visits": 55,
-          "rpv": 410.8,
+          "rpv": 410.34,
           "rebooked_rate": 0.7692,
           "completed_rate": 0.3195,
           "days_worked": 5,
-          "rpd": 4518.83,
+          "rpd": 4513.75,
           "revenue_lm": 63863.49
         },
         {
@@ -1757,13 +1757,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 21158.64,
+          "revenue": 21133.27,
           "visits": 20,
-          "rpv": 1057.93,
+          "rpv": 1056.66,
           "rebooked_rate": 0.6,
           "completed_rate": 0.1887,
           "days_worked": 4,
-          "rpd": 5289.66,
+          "rpd": 5283.32,
           "revenue_lm": 73468.73
         },
         {
@@ -1772,13 +1772,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 20887.34,
+          "revenue": 20861.97,
           "visits": 26,
-          "rpv": 803.36,
+          "rpv": 802.38,
           "rebooked_rate": 0.6667,
           "completed_rate": 0.2281,
           "days_worked": 5,
-          "rpd": 4177.47,
+          "rpd": 4172.39,
           "revenue_lm": 85624.34
         },
         {
@@ -1877,13 +1877,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 18054.38,
+          "revenue": 18029.01,
           "visits": 29,
-          "rpv": 622.56,
+          "rpv": 621.69,
           "rebooked_rate": 0.5517,
           "completed_rate": 0.3085,
           "days_worked": 4,
-          "rpd": 4513.6,
+          "rpd": 4507.25,
           "revenue_lm": 49967.86
         },
         {
@@ -1907,13 +1907,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 17057.85,
+          "revenue": 17032.48,
           "visits": 21,
-          "rpv": 812.28,
+          "rpv": 811.07,
           "rebooked_rate": 0.6667,
           "completed_rate": 0.1826,
           "days_worked": 3,
-          "rpd": 5685.95,
+          "rpd": 5677.49,
           "revenue_lm": 101648.52
         },
         {
@@ -1937,13 +1937,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 15835.01,
+          "revenue": 15809.64,
           "visits": 29,
-          "rpv": 546.03,
+          "rpv": 545.16,
           "rebooked_rate": 0.6667,
           "completed_rate": 0.3295,
           "days_worked": 7,
-          "rpd": 2262.14,
+          "rpd": 2258.52,
           "revenue_lm": 47660.31
         },
         {
@@ -2042,13 +2042,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 14340.55,
+          "revenue": 14315.18,
           "visits": 16,
-          "rpv": 896.28,
+          "rpv": 894.7,
           "rebooked_rate": 0.625,
           "completed_rate": 0.186,
           "days_worked": 3,
-          "rpd": 4780.18,
+          "rpd": 4771.73,
           "revenue_lm": 80388.68
         },
         {
@@ -2177,13 +2177,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 11979.17,
+          "revenue": 11953.8,
           "visits": 13,
-          "rpv": 921.47,
+          "rpv": 919.52,
           "rebooked_rate": 0.4615,
           "completed_rate": 0.1667,
           "days_worked": 4,
-          "rpd": 2994.79,
+          "rpd": 2988.45,
           "revenue_lm": 85199.58
         },
         {
@@ -2237,13 +2237,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 11255.05,
+          "revenue": 11229.68,
           "visits": 16,
-          "rpv": 703.44,
+          "rpv": 701.85,
           "rebooked_rate": 0.6429,
           "completed_rate": 0.25,
           "days_worked": 3,
-          "rpd": 3751.68,
+          "rpd": 3743.23,
           "revenue_lm": 34061.36
         },
         {
@@ -2372,13 +2372,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 8989.17,
+          "revenue": 8963.8,
           "visits": 10,
-          "rpv": 898.92,
+          "rpv": 896.38,
           "rebooked_rate": 0.3,
           "completed_rate": 0.3333,
           "days_worked": 4,
-          "rpd": 2247.29,
+          "rpd": 2240.95,
           "revenue_lm": 29641
         },
         {
@@ -2477,13 +2477,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 7884.59,
+          "revenue": 7859.22,
           "visits": 12,
-          "rpv": 657.05,
+          "rpv": 654.93,
           "rebooked_rate": 0.1818,
           "completed_rate": 0.4583,
           "days_worked": 5,
-          "rpd": 1576.92,
+          "rpd": 1571.84,
           "revenue_lm": 11690.42
         },
         {
@@ -2657,13 +2657,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 3974.17,
+          "revenue": 3948.8,
           "visits": 2,
-          "rpv": 1987.09,
+          "rpv": 1974.4,
           "rebooked_rate": 0,
           "completed_rate": 0.1176,
           "days_worked": 1,
-          "rpd": 3974.17,
+          "rpd": 3948.8,
           "revenue_lm": 12723.2
         },
         {
@@ -3054,7 +3054,7 @@
           "completed_rate": 0,
           "days_worked": 0,
           "rpd": null,
-          "revenue_lm": 0.03
+          "revenue_lm": 0
         },
         {
           "employee": "Whitney Fritzie",
@@ -3369,13 +3369,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 314945.19,
+          "revenue": 311690.34,
           "visits": 389,
-          "rpv": 809.63,
+          "rpv": 801.26,
           "rebooked_rate": 0.6371,
           "completed_rate": 0.6696,
           "days_worked": 55,
-          "rpd": 5726.28
+          "rpd": 5667.1
         },
         {
           "employee": "Jennifer Angilletta",
@@ -3476,34 +3476,6 @@
           "rpd": 4236.3
         },
         {
-          "employee": "Lindsay Korn",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 261624.74,
-          "visits": 287,
-          "rpv": 911.58,
-          "rebooked_rate": 0.5543,
-          "completed_rate": 0.6934,
-          "days_worked": 38,
-          "rpd": 6884.86
-        },
-        {
-          "employee": "Michelle Doran",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": true,
-          "revenue": 267845.84,
-          "visits": 287,
-          "rpv": 933.26,
-          "rebooked_rate": 0.7986,
-          "completed_rate": 0.6112,
-          "days_worked": 53,
-          "rpd": 5053.7
-        },
-        {
           "employee": "Meghan Dasher",
           "brand": "The Laser Center of Marin",
           "region": "West Coast",
@@ -3518,18 +3490,46 @@
           "rpd": 6628.89
         },
         {
+          "employee": "Lindsay Korn",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 258369.89,
+          "visits": 287,
+          "rpv": 900.24,
+          "rebooked_rate": 0.5543,
+          "completed_rate": 0.6934,
+          "days_worked": 38,
+          "rpd": 6799.21
+        },
+        {
+          "employee": "Michelle Doran",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": true,
+          "revenue": 264590.99,
+          "visits": 287,
+          "rpv": 921.92,
+          "rebooked_rate": 0.7986,
+          "completed_rate": 0.6112,
+          "days_worked": 53,
+          "rpd": 4992.28
+        },
+        {
           "employee": "Kaitlyn Morrison",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 249378.48,
+          "revenue": 246123.63,
           "visits": 318,
-          "rpv": 784.21,
+          "rpv": 773.97,
           "rebooked_rate": 0.6613,
           "completed_rate": 0.6521,
           "days_worked": 55,
-          "rpd": 4534.15
+          "rpd": 4474.98
         },
         {
           "employee": "Alison Chiques",
@@ -3602,20 +3602,6 @@
           "rpd": 6854.36
         },
         {
-          "employee": "Natalie Phipps",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 251205.36,
-          "visits": 305,
-          "rpv": 823.62,
-          "rebooked_rate": 0.6118,
-          "completed_rate": 0.636,
-          "days_worked": 45,
-          "rpd": 5582.34
-        },
-        {
           "employee": "Dana Dendinger",
           "brand": "Anne Therese Aesthetic Medicine",
           "region": "East Coast",
@@ -3630,6 +3616,20 @@
           "rpd": 3904.45
         },
         {
+          "employee": "Natalie Phipps",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 247950.51,
+          "visits": 305,
+          "rpv": 812.95,
+          "rebooked_rate": 0.6118,
+          "completed_rate": 0.636,
+          "days_worked": 45,
+          "rpd": 5510.01
+        },
+        {
           "employee": "Tanya Lawson",
           "brand": "Inbloom Health and Medispa",
           "region": "East Coast",
@@ -3642,20 +3642,6 @@
           "completed_rate": 0.6572,
           "days_worked": 89,
           "rpd": 3143.29
-        },
-        {
-          "employee": "Jenna Poel",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 258256.65,
-          "visits": 351,
-          "rpv": 735.77,
-          "rebooked_rate": 0.5736,
-          "completed_rate": 0.7363,
-          "days_worked": 62,
-          "rpd": 4165.43
         },
         {
           "employee": "Katie Wilson",
@@ -3684,6 +3670,20 @@
           "completed_rate": 0.662,
           "days_worked": 48,
           "rpd": 4368.63
+        },
+        {
+          "employee": "Jenna Poel",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 255001.8,
+          "visits": 351,
+          "rpv": 726.5,
+          "rebooked_rate": 0.5736,
+          "completed_rate": 0.7363,
+          "days_worked": 62,
+          "rpd": 4112.93
         },
         {
           "employee": "Lisa Leung",
@@ -3812,34 +3812,6 @@
           "rpd": 6840.43
         },
         {
-          "employee": "Maquela Barron",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 163814.45,
-          "visits": 374,
-          "rpv": 438.01,
-          "rebooked_rate": 0.6713,
-          "completed_rate": 0.7556,
-          "days_worked": 70,
-          "rpd": 2340.21
-        },
-        {
-          "employee": "Maria Campagnone",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 201280.01,
-          "visits": 288,
-          "rpv": 698.89,
-          "rebooked_rate": 0.6095,
-          "completed_rate": 0.731,
-          "days_worked": 53,
-          "rpd": 3797.74
-        },
-        {
           "employee": "Jason Rivera-Muscari",
           "brand": "Flawless",
           "region": "West Coast",
@@ -3880,6 +3852,34 @@
           "completed_rate": 0.6544,
           "days_worked": 50,
           "rpd": 3150.8
+        },
+        {
+          "employee": "Maquela Barron",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 160559.6,
+          "visits": 374,
+          "rpv": 429.3,
+          "rebooked_rate": 0.6713,
+          "completed_rate": 0.7556,
+          "days_worked": 70,
+          "rpd": 2293.71
+        },
+        {
+          "employee": "Maria Campagnone",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 198025.16,
+          "visits": 288,
+          "rpv": 687.59,
+          "rebooked_rate": 0.6095,
+          "completed_rate": 0.731,
+          "days_worked": 53,
+          "rpd": 3736.32
         },
         {
           "employee": "Mckenzie Barnes",
@@ -3924,20 +3924,6 @@
           "rpd": 6948.11
         },
         {
-          "employee": "Erin Froio",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 215473.33,
-          "visits": 378,
-          "rpv": 570.04,
-          "rebooked_rate": 0.7059,
-          "completed_rate": 0.682,
-          "days_worked": 57,
-          "rpd": 3780.23
-        },
-        {
           "employee": "Gillian Pfaff",
           "brand": "LexRX",
           "region": "East Coast",
@@ -3952,18 +3938,32 @@
           "rpd": 2512.27
         },
         {
+          "employee": "Erin Froio",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 212218.48,
+          "visits": 378,
+          "rpv": 561.42,
+          "rebooked_rate": 0.7059,
+          "completed_rate": 0.682,
+          "days_worked": 57,
+          "rpd": 3723.13
+        },
+        {
           "employee": "Allison Mcaniff",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 181515.87,
+          "revenue": 178261.02,
           "visits": 291,
-          "rpv": 623.77,
+          "rpv": 612.58,
           "rebooked_rate": 0.5839,
           "completed_rate": 0.7275,
           "days_worked": 54,
-          "rpd": 3361.4
+          "rpd": 3301.13
         },
         {
           "employee": "Catherine Borrego",
@@ -4377,13 +4377,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 98653.16,
+          "revenue": 95398.31,
           "visits": 294,
-          "rpv": 335.55,
+          "rpv": 324.48,
           "rebooked_rate": 0.739,
           "completed_rate": 0.643,
           "days_worked": 39,
-          "rpd": 2529.57
+          "rpd": 2446.11
         },
         {
           "employee": "Andrea Lord",
@@ -4545,13 +4545,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 148979.25,
+          "revenue": 145724.4,
           "visits": 419,
-          "rpv": 355.56,
+          "rpv": 347.79,
           "rebooked_rate": 0.6455,
           "completed_rate": 0.7323,
           "days_worked": 51,
-          "rpd": 2921.16
+          "rpd": 2857.34
         },
         {
           "employee": "Lisa Leblanc",
@@ -4596,20 +4596,6 @@
           "rpd": 633.77
         },
         {
-          "employee": "Grace Canavan",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 0,
-          "visits": 0,
-          "rpv": null,
-          "rebooked_rate": null,
-          "completed_rate": null,
-          "days_worked": 0,
-          "rpd": null
-        },
-        {
           "employee": "Isabella Teodoro",
           "brand": "Holden Timeless Beauty",
           "region": "West Coast",
@@ -4624,32 +4610,18 @@
           "rpd": 603.15
         },
         {
-          "employee": "Amelia Noto",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 20146.04,
-          "visits": 2,
-          "rpv": 10073.02,
-          "rebooked_rate": 0,
-          "completed_rate": 0,
-          "days_worked": 2,
-          "rpd": 10073.02
-        },
-        {
-          "employee": "Madison Avila",
+          "employee": "Grace Canavan",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
           "revenue": 0,
-          "visits": 1,
-          "rpv": 0,
-          "rebooked_rate": 0,
-          "completed_rate": 1,
-          "days_worked": 1,
-          "rpd": 0
+          "visits": 0,
+          "rpv": null,
+          "rebooked_rate": null,
+          "completed_rate": null,
+          "days_worked": 0,
+          "rpd": null
         },
         {
           "employee": "Ashley Fennell",
@@ -4677,6 +4649,34 @@
           "rebooked_rate": 0,
           "completed_rate": 0.8,
           "days_worked": 2,
+          "rpd": 0
+        },
+        {
+          "employee": "Amelia Noto",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 16891.19,
+          "visits": 2,
+          "rpv": 8445.6,
+          "rebooked_rate": 0,
+          "completed_rate": 0,
+          "days_worked": 2,
+          "rpd": 8445.6
+        },
+        {
+          "employee": "Madison Avila",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 0,
+          "visits": 1,
+          "rpv": 0,
+          "rebooked_rate": 0,
+          "completed_rate": 1,
+          "days_worked": 1,
           "rpd": 0
         },
         {
@@ -5611,13 +5611,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 445614.73,
+          "revenue": 444360.1,
           "visits": 539,
-          "rpv": 826.74,
+          "rpv": 824.42,
           "rebooked_rate": 0.6723,
           "completed_rate": 0.6842,
           "days_worked": 62,
-          "rpd": 7187.33
+          "rpd": 7167.1
         },
         {
           "employee": "Jennifer Angilletta",
@@ -5718,34 +5718,6 @@
           "rpd": 5288.96
         },
         {
-          "employee": "Lindsay Korn",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 319893.89,
-          "visits": 379,
-          "rpv": 844.05,
-          "rebooked_rate": 0.6128,
-          "completed_rate": 0.6994,
-          "days_worked": 50,
-          "rpd": 6397.88
-        },
-        {
-          "employee": "Michelle Doran",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": true,
-          "revenue": 294934.8,
-          "visits": 348,
-          "rpv": 847.51,
-          "rebooked_rate": 0.8256,
-          "completed_rate": 0.637,
-          "days_worked": 48,
-          "rpd": 6144.47
-        },
-        {
           "employee": "Meghan Dasher",
           "brand": "The Laser Center of Marin",
           "region": "West Coast",
@@ -5760,18 +5732,46 @@
           "rpd": 8254.49
         },
         {
+          "employee": "Lindsay Korn",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 318639.26,
+          "visits": 379,
+          "rpv": 840.74,
+          "rebooked_rate": 0.6128,
+          "completed_rate": 0.6994,
+          "days_worked": 50,
+          "rpd": 6372.79
+        },
+        {
+          "employee": "Michelle Doran",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": true,
+          "revenue": 293680.17,
+          "visits": 348,
+          "rpv": 843.91,
+          "rebooked_rate": 0.8256,
+          "completed_rate": 0.637,
+          "days_worked": 48,
+          "rpd": 6118.34
+        },
+        {
           "employee": "Kaitlyn Morrison",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 297320.14,
+          "revenue": 296065.51,
           "visits": 376,
-          "rpv": 790.75,
+          "rpv": 787.41,
           "rebooked_rate": 0.6164,
           "completed_rate": 0.7148,
           "days_worked": 60,
-          "rpd": 4955.34
+          "rpd": 4934.43
         },
         {
           "employee": "Alison Chiques",
@@ -5844,20 +5844,6 @@
           "rpd": 8690.87
         },
         {
-          "employee": "Natalie Phipps",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 238308.05,
-          "visits": 293,
-          "rpv": 813.34,
-          "rebooked_rate": 0.7024,
-          "completed_rate": 0.6752,
-          "days_worked": 45,
-          "rpd": 5295.73
-        },
-        {
           "employee": "Dana Dendinger",
           "brand": "Anne Therese Aesthetic Medicine",
           "region": "East Coast",
@@ -5872,6 +5858,20 @@
           "rpd": 4405.94
         },
         {
+          "employee": "Natalie Phipps",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 237053.42,
+          "visits": 293,
+          "rpv": 809.06,
+          "rebooked_rate": 0.7024,
+          "completed_rate": 0.6752,
+          "days_worked": 45,
+          "rpd": 5267.85
+        },
+        {
           "employee": "Tanya Lawson",
           "brand": "Inbloom Health and Medispa",
           "region": "East Coast",
@@ -5884,20 +5884,6 @@
           "completed_rate": 0.5991,
           "days_worked": 91,
           "rpd": 3139.69
-        },
-        {
-          "employee": "Jenna Poel",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 245580.15,
-          "visits": 338,
-          "rpv": 726.57,
-          "rebooked_rate": 0.6655,
-          "completed_rate": 0.6872,
-          "days_worked": 61,
-          "rpd": 4025.9
         },
         {
           "employee": "Katie Wilson",
@@ -5926,6 +5912,20 @@
           "completed_rate": 0.7475,
           "days_worked": 58,
           "rpd": 4655.57
+        },
+        {
+          "employee": "Jenna Poel",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 244325.52,
+          "visits": 338,
+          "rpv": 722.86,
+          "rebooked_rate": 0.6655,
+          "completed_rate": 0.6872,
+          "days_worked": 61,
+          "rpd": 4005.34
         },
         {
           "employee": "Lisa Leung",
@@ -6054,34 +6054,6 @@
           "rpd": 7004.68
         },
         {
-          "employee": "Maquela Barron",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 226965.27,
-          "visits": 581,
-          "rpv": 390.65,
-          "rebooked_rate": 0.7231,
-          "completed_rate": 0.7342,
-          "days_worked": 77,
-          "rpd": 2947.6
-        },
-        {
-          "employee": "Maria Campagnone",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 206165.02,
-          "visits": 294,
-          "rpv": 701.24,
-          "rebooked_rate": 0.6164,
-          "completed_rate": 0.7112,
-          "days_worked": 62,
-          "rpd": 3325.24
-        },
-        {
           "employee": "Jason Rivera-Muscari",
           "brand": "Flawless",
           "region": "West Coast",
@@ -6122,6 +6094,34 @@
           "completed_rate": 0.6815,
           "days_worked": 48,
           "rpd": 4699.22
+        },
+        {
+          "employee": "Maquela Barron",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 225710.64,
+          "visits": 581,
+          "rpv": 388.49,
+          "rebooked_rate": 0.7231,
+          "completed_rate": 0.7342,
+          "days_worked": 77,
+          "rpd": 2931.31
+        },
+        {
+          "employee": "Maria Campagnone",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 204910.39,
+          "visits": 294,
+          "rpv": 696.97,
+          "rebooked_rate": 0.6164,
+          "completed_rate": 0.7112,
+          "days_worked": 62,
+          "rpd": 3305.01
         },
         {
           "employee": "Mckenzie Barnes",
@@ -6166,20 +6166,6 @@
           "rpd": 7880.68
         },
         {
-          "employee": "Erin Froio",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 180102.37,
-          "visits": 340,
-          "rpv": 529.71,
-          "rebooked_rate": 0.6761,
-          "completed_rate": 0.6822,
-          "days_worked": 59,
-          "rpd": 3052.58
-        },
-        {
           "employee": "Gillian Pfaff",
           "brand": "LexRX",
           "region": "East Coast",
@@ -6194,18 +6180,32 @@
           "rpd": 2572.42
         },
         {
+          "employee": "Erin Froio",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 178847.74,
+          "visits": 340,
+          "rpv": 526.02,
+          "rebooked_rate": 0.6761,
+          "completed_rate": 0.6822,
+          "days_worked": 59,
+          "rpd": 3031.32
+        },
+        {
           "employee": "Allison Mcaniff",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 217521.89,
+          "revenue": 216267.26,
           "visits": 377,
-          "rpv": 576.98,
+          "rpv": 573.65,
           "rebooked_rate": 0.6321,
           "completed_rate": 0.7038,
           "days_worked": 61,
-          "rpd": 3565.93
+          "rpd": 3545.36
         },
         {
           "employee": "Catherine Borrego",
@@ -6619,13 +6619,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 102502.88,
+          "revenue": 101248.25,
           "visits": 184,
-          "rpv": 557.08,
+          "rpv": 550.26,
           "rebooked_rate": 0.6328,
           "completed_rate": 0.7817,
           "days_worked": 56,
-          "rpd": 1830.41
+          "rpd": 1808
         },
         {
           "employee": "Andrea Lord",
@@ -6838,20 +6838,6 @@
           "rpd": 1081.44
         },
         {
-          "employee": "Grace Canavan",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 0,
-          "visits": 0,
-          "rpv": null,
-          "rebooked_rate": null,
-          "completed_rate": null,
-          "days_worked": 0,
-          "rpd": null
-        },
-        {
           "employee": "Isabella Teodoro",
           "brand": "Holden Timeless Beauty",
           "region": "West Coast",
@@ -6866,21 +6852,7 @@
           "rpd": 1561.78
         },
         {
-          "employee": "Amelia Noto",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 66048.42,
-          "visits": 138,
-          "rpv": 478.61,
-          "rebooked_rate": 0.4952,
-          "completed_rate": 0.8263,
-          "days_worked": 45,
-          "rpd": 1467.74
-        },
-        {
-          "employee": "Madison Avila",
+          "employee": "Grace Canavan",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
@@ -6920,6 +6892,34 @@
           "completed_rate": 0.9714,
           "days_worked": 15,
           "rpd": 2256.09
+        },
+        {
+          "employee": "Amelia Noto",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 64793.79,
+          "visits": 138,
+          "rpv": 469.52,
+          "rebooked_rate": 0.4952,
+          "completed_rate": 0.8263,
+          "days_worked": 45,
+          "rpd": 1439.86
+        },
+        {
+          "employee": "Madison Avila",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 0,
+          "visits": 0,
+          "rpv": null,
+          "rebooked_rate": null,
+          "completed_rate": null,
+          "days_worked": 0,
+          "rpd": null
         },
         {
           "employee": "Rachael Mclean",
@@ -7853,13 +7853,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 358570.1,
+          "revenue": 354020.83,
           "visits": 413,
-          "rpv": 868.21,
+          "rpv": 857.19,
           "rebooked_rate": 0.683,
           "completed_rate": 0.6326,
           "days_worked": 51,
-          "rpd": 7030.79
+          "rpd": 6941.58
         },
         {
           "employee": "Jennifer Angilletta",
@@ -7960,34 +7960,6 @@
           "rpd": 4783.74
         },
         {
-          "employee": "Lindsay Korn",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 255064.5,
-          "visits": 301,
-          "rpv": 847.39,
-          "rebooked_rate": 0.6036,
-          "completed_rate": 0.652,
-          "days_worked": 39,
-          "rpd": 6540.12
-        },
-        {
-          "employee": "Michelle Doran",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": true,
-          "revenue": 275929.51,
-          "visits": 283,
-          "rpv": 975.02,
-          "rebooked_rate": 0.8179,
-          "completed_rate": 0.6034,
-          "days_worked": 48,
-          "rpd": 5748.53
-        },
-        {
           "employee": "Meghan Dasher",
           "brand": "The Laser Center of Marin",
           "region": "West Coast",
@@ -8002,18 +7974,46 @@
           "rpd": 7802.88
         },
         {
+          "employee": "Lindsay Korn",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 250515.23,
+          "visits": 301,
+          "rpv": 832.28,
+          "rebooked_rate": 0.6036,
+          "completed_rate": 0.652,
+          "days_worked": 39,
+          "rpd": 6423.47
+        },
+        {
+          "employee": "Michelle Doran",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": true,
+          "revenue": 271380.24,
+          "visits": 283,
+          "rpv": 958.94,
+          "rebooked_rate": 0.8179,
+          "completed_rate": 0.6034,
+          "days_worked": 48,
+          "rpd": 5653.75
+        },
+        {
           "employee": "Kaitlyn Morrison",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 280649.92,
+          "revenue": 276100.65,
           "visits": 349,
-          "rpv": 804.15,
+          "rpv": 791.12,
           "rebooked_rate": 0.6006,
           "completed_rate": 0.6503,
           "days_worked": 55,
-          "rpd": 5102.73
+          "rpd": 5020.01
         },
         {
           "employee": "Alison Chiques",
@@ -8086,20 +8086,6 @@
           "rpd": 9842.3
         },
         {
-          "employee": "Natalie Phipps",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 245382.25,
-          "visits": 296,
-          "rpv": 828.99,
-          "rebooked_rate": 0.625,
-          "completed_rate": 0.6797,
-          "days_worked": 48,
-          "rpd": 5112.13
-        },
-        {
           "employee": "Dana Dendinger",
           "brand": "Anne Therese Aesthetic Medicine",
           "region": "East Coast",
@@ -8114,6 +8100,20 @@
           "rpd": 4153.54
         },
         {
+          "employee": "Natalie Phipps",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 240832.98,
+          "visits": 296,
+          "rpv": 813.62,
+          "rebooked_rate": 0.625,
+          "completed_rate": 0.6797,
+          "days_worked": 48,
+          "rpd": 5017.35
+        },
+        {
           "employee": "Tanya Lawson",
           "brand": "Inbloom Health and Medispa",
           "region": "East Coast",
@@ -8126,20 +8126,6 @@
           "completed_rate": 0.5786,
           "days_worked": 92,
           "rpd": 2156.71
-        },
-        {
-          "employee": "Jenna Poel",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 196038.69,
-          "visits": 272,
-          "rpv": 720.73,
-          "rebooked_rate": 0.6215,
-          "completed_rate": 0.6931,
-          "days_worked": 53,
-          "rpd": 3698.84
         },
         {
           "employee": "Katie Wilson",
@@ -8168,6 +8154,20 @@
           "completed_rate": 0.7172,
           "days_worked": 54,
           "rpd": 4382.89
+        },
+        {
+          "employee": "Jenna Poel",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 191489.42,
+          "visits": 272,
+          "rpv": 704.01,
+          "rebooked_rate": 0.6215,
+          "completed_rate": 0.6931,
+          "days_worked": 53,
+          "rpd": 3613.01
         },
         {
           "employee": "Lisa Leung",
@@ -8296,34 +8296,6 @@
           "rpd": 8959.64
         },
         {
-          "employee": "Maquela Barron",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 199760.15,
-          "visits": 495,
-          "rpv": 403.56,
-          "rebooked_rate": 0.7086,
-          "completed_rate": 0.7402,
-          "days_worked": 63,
-          "rpd": 3170.8
-        },
-        {
-          "employee": "Maria Campagnone",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 172956.07,
-          "visits": 228,
-          "rpv": 758.58,
-          "rebooked_rate": 0.5952,
-          "completed_rate": 0.6746,
-          "days_worked": 49,
-          "rpd": 3529.72
-        },
-        {
           "employee": "Jason Rivera-Muscari",
           "brand": "Flawless",
           "region": "West Coast",
@@ -8364,6 +8336,34 @@
           "completed_rate": 0.711,
           "days_worked": 51,
           "rpd": 4272.26
+        },
+        {
+          "employee": "Maquela Barron",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 195210.88,
+          "visits": 495,
+          "rpv": 394.37,
+          "rebooked_rate": 0.7086,
+          "completed_rate": 0.7402,
+          "days_worked": 63,
+          "rpd": 3098.59
+        },
+        {
+          "employee": "Maria Campagnone",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 168406.8,
+          "visits": 228,
+          "rpv": 738.63,
+          "rebooked_rate": 0.5952,
+          "completed_rate": 0.6746,
+          "days_worked": 49,
+          "rpd": 3436.87
         },
         {
           "employee": "Mckenzie Barnes",
@@ -8408,20 +8408,6 @@
           "rpd": 8723.56
         },
         {
-          "employee": "Erin Froio",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 165597.38,
-          "visits": 325,
-          "rpv": 509.53,
-          "rebooked_rate": 0.7185,
-          "completed_rate": 0.7408,
-          "days_worked": 57,
-          "rpd": 2905.22
-        },
-        {
           "employee": "Gillian Pfaff",
           "brand": "LexRX",
           "region": "East Coast",
@@ -8436,18 +8422,32 @@
           "rpd": 3374.26
         },
         {
+          "employee": "Erin Froio",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 161048.11,
+          "visits": 325,
+          "rpv": 495.53,
+          "rebooked_rate": 0.7185,
+          "completed_rate": 0.7408,
+          "days_worked": 57,
+          "rpd": 2825.41
+        },
+        {
           "employee": "Allison Mcaniff",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 162160.93,
+          "revenue": 157611.66,
           "visits": 257,
-          "rpv": 630.98,
+          "rpv": 613.27,
           "rebooked_rate": 0.5656,
           "completed_rate": 0.728,
           "days_worked": 49,
-          "rpd": 3309.41
+          "rpd": 3216.56
         },
         {
           "employee": "Catherine Borrego",
@@ -8861,13 +8861,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 59431.88,
+          "revenue": 54882.61,
           "visits": 103,
-          "rpv": 577.01,
+          "rpv": 532.84,
           "rebooked_rate": 0.7113,
           "completed_rate": 0.5635,
           "days_worked": 35,
-          "rpd": 1698.05
+          "rpd": 1568.07
         },
         {
           "employee": "Andrea Lord",
@@ -9080,20 +9080,6 @@
           "rpd": 1751.96
         },
         {
-          "employee": "Grace Canavan",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 36729.4,
-          "visits": 32,
-          "rpv": 1147.79,
-          "rebooked_rate": 0.6,
-          "completed_rate": 0.75,
-          "days_worked": 13,
-          "rpd": 2825.34
-        },
-        {
           "employee": "Isabella Teodoro",
           "brand": "Holden Timeless Beauty",
           "region": "West Coast",
@@ -9108,32 +9094,18 @@
           "rpd": 1148.55
         },
         {
-          "employee": "Amelia Noto",
+          "employee": "Grace Canavan",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 0,
-          "visits": 0,
-          "rpv": null,
-          "rebooked_rate": null,
-          "completed_rate": null,
-          "days_worked": 0,
-          "rpd": null
-        },
-        {
-          "employee": "Madison Avila",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 40658.47,
-          "visits": 41,
-          "rpv": 991.67,
-          "rebooked_rate": 0.3171,
-          "completed_rate": 0.9111,
-          "days_worked": 16,
-          "rpd": 2541.15
+          "revenue": 32180.13,
+          "visits": 32,
+          "rpv": 1005.63,
+          "rebooked_rate": 0.6,
+          "completed_rate": 0.75,
+          "days_worked": 13,
+          "rpd": 2475.39
         },
         {
           "employee": "Ashley Fennell",
@@ -9162,6 +9134,34 @@
           "completed_rate": 0.9583,
           "days_worked": 21,
           "rpd": 1494.89
+        },
+        {
+          "employee": "Amelia Noto",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 0,
+          "visits": 0,
+          "rpv": null,
+          "rebooked_rate": null,
+          "completed_rate": null,
+          "days_worked": 0,
+          "rpd": null
+        },
+        {
+          "employee": "Madison Avila",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 36109.2,
+          "visits": 41,
+          "rpv": 880.71,
+          "rebooked_rate": 0.3171,
+          "completed_rate": 0.9111,
+          "days_worked": 16,
+          "rpd": 2256.82
         },
         {
           "employee": "Rachael Mclean",
@@ -10095,13 +10095,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 271858.13,
+          "revenue": 270468.5,
           "visits": 295,
-          "rpv": 921.55,
+          "rpv": 916.84,
           "rebooked_rate": 0.5973,
           "completed_rate": 0.5375,
           "days_worked": 37,
-          "rpd": 7347.52
+          "rpd": 7309.96
         },
         {
           "employee": "Jennifer Angilletta",
@@ -10202,34 +10202,6 @@
           "rpd": 5157.78
         },
         {
-          "employee": "Lindsay Korn",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 220564.16,
-          "visits": 238,
-          "rpv": 926.74,
-          "rebooked_rate": 0.6306,
-          "completed_rate": 0.5862,
-          "days_worked": 30,
-          "rpd": 7352.14
-        },
-        {
-          "employee": "Michelle Doran",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": true,
-          "revenue": 213779.33,
-          "visits": 220,
-          "rpv": 971.72,
-          "rebooked_rate": 0.8182,
-          "completed_rate": 0.5081,
-          "days_worked": 26,
-          "rpd": 8222.28
-        },
-        {
           "employee": "Meghan Dasher",
           "brand": "The Laser Center of Marin",
           "region": "West Coast",
@@ -10244,18 +10216,46 @@
           "rpd": 7909.65
         },
         {
+          "employee": "Lindsay Korn",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 219174.53,
+          "visits": 238,
+          "rpv": 920.9,
+          "rebooked_rate": 0.6306,
+          "completed_rate": 0.5862,
+          "days_worked": 30,
+          "rpd": 7305.82
+        },
+        {
+          "employee": "Michelle Doran",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": true,
+          "revenue": 212389.7,
+          "visits": 220,
+          "rpv": 965.41,
+          "rebooked_rate": 0.8182,
+          "completed_rate": 0.5081,
+          "days_worked": 26,
+          "rpd": 8168.83
+        },
+        {
           "employee": "Kaitlyn Morrison",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 196530.17,
+          "revenue": 195140.54,
           "visits": 243,
-          "rpv": 808.77,
+          "rpv": 803.05,
           "rebooked_rate": 0.5523,
           "completed_rate": 0.5718,
           "days_worked": 39,
-          "rpd": 5039.24
+          "rpd": 5003.6
         },
         {
           "employee": "Alison Chiques",
@@ -10328,20 +10328,6 @@
           "rpd": 6785.02
         },
         {
-          "employee": "Natalie Phipps",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 228162.96,
-          "visits": 264,
-          "rpv": 864.25,
-          "rebooked_rate": 0.6154,
-          "completed_rate": 0.568,
-          "days_worked": 36,
-          "rpd": 6337.86
-        },
-        {
           "employee": "Dana Dendinger",
           "brand": "Anne Therese Aesthetic Medicine",
           "region": "East Coast",
@@ -10356,6 +10342,20 @@
           "rpd": 4160.1
         },
         {
+          "employee": "Natalie Phipps",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 226773.33,
+          "visits": 264,
+          "rpv": 858.99,
+          "rebooked_rate": 0.6154,
+          "completed_rate": 0.568,
+          "days_worked": 36,
+          "rpd": 6299.26
+        },
+        {
           "employee": "Tanya Lawson",
           "brand": "Inbloom Health and Medispa",
           "region": "East Coast",
@@ -10368,20 +10368,6 @@
           "completed_rate": 0.5629,
           "days_worked": 67,
           "rpd": 2088.21
-        },
-        {
-          "employee": "Jenna Poel",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 193048.62,
-          "visits": 235,
-          "rpv": 821.48,
-          "rebooked_rate": 0.6425,
-          "completed_rate": 0.5888,
-          "days_worked": 42,
-          "rpd": 4596.4
         },
         {
           "employee": "Katie Wilson",
@@ -10410,6 +10396,20 @@
           "completed_rate": 0.592,
           "days_worked": 32,
           "rpd": 5378.88
+        },
+        {
+          "employee": "Jenna Poel",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 191658.99,
+          "visits": 235,
+          "rpv": 815.57,
+          "rebooked_rate": 0.6425,
+          "completed_rate": 0.5888,
+          "days_worked": 42,
+          "rpd": 4563.31
         },
         {
           "employee": "Lisa Leung",
@@ -10538,34 +10538,6 @@
           "rpd": 7100.67
         },
         {
-          "employee": "Maquela Barron",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 171731.18,
-          "visits": 387,
-          "rpv": 443.75,
-          "rebooked_rate": 0.75,
-          "completed_rate": 0.6678,
-          "days_worked": 43,
-          "rpd": 3993.75
-        },
-        {
-          "employee": "Maria Campagnone",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 181062.94,
-          "visits": 193,
-          "rpv": 938.15,
-          "rebooked_rate": 0.6568,
-          "completed_rate": 0.5634,
-          "days_worked": 42,
-          "rpd": 4311.02
-        },
-        {
           "employee": "Jason Rivera-Muscari",
           "brand": "Flawless",
           "region": "West Coast",
@@ -10606,6 +10578,34 @@
           "completed_rate": 0.5182,
           "days_worked": 37,
           "rpd": 4187.29
+        },
+        {
+          "employee": "Maquela Barron",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 170341.55,
+          "visits": 387,
+          "rpv": 440.16,
+          "rebooked_rate": 0.75,
+          "completed_rate": 0.6678,
+          "days_worked": 43,
+          "rpd": 3961.43
+        },
+        {
+          "employee": "Maria Campagnone",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 179673.31,
+          "visits": 193,
+          "rpv": 930.95,
+          "rebooked_rate": 0.6568,
+          "completed_rate": 0.5634,
+          "days_worked": 42,
+          "rpd": 4277.94
         },
         {
           "employee": "Mckenzie Barnes",
@@ -10650,20 +10650,6 @@
           "rpd": 8962.45
         },
         {
-          "employee": "Erin Froio",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 146654.85,
-          "visits": 255,
-          "rpv": 575.12,
-          "rebooked_rate": 0.6243,
-          "completed_rate": 0.6423,
-          "days_worked": 46,
-          "rpd": 3188.15
-        },
-        {
           "employee": "Gillian Pfaff",
           "brand": "LexRX",
           "region": "East Coast",
@@ -10678,18 +10664,32 @@
           "rpd": 3778.67
         },
         {
+          "employee": "Erin Froio",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 145265.22,
+          "visits": 255,
+          "rpv": 569.67,
+          "rebooked_rate": 0.6243,
+          "completed_rate": 0.6423,
+          "days_worked": 46,
+          "rpd": 3157.94
+        },
+        {
           "employee": "Allison Mcaniff",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 132511.26,
+          "revenue": 131121.63,
           "visits": 176,
-          "rpv": 752.9,
+          "rpv": 745.01,
           "rebooked_rate": 0.5549,
           "completed_rate": 0.5641,
           "days_worked": 39,
-          "rpd": 3397.72
+          "rpd": 3362.09
         },
         {
           "employee": "Catherine Borrego",
@@ -11103,13 +11103,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 63218.74,
+          "revenue": 61829.11,
           "visits": 85,
-          "rpv": 743.75,
+          "rpv": 727.4,
           "rebooked_rate": 0.5615,
           "completed_rate": 0.4942,
           "days_worked": 21,
-          "rpd": 3010.42
+          "rpd": 2944.24
         },
         {
           "employee": "Andrea Lord",
@@ -11322,20 +11322,6 @@
           "rpd": 1564.57
         },
         {
-          "employee": "Grace Canavan",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 59306.24,
-          "visits": 84,
-          "rpv": 706.03,
-          "rebooked_rate": 0.506,
-          "completed_rate": 0.7094,
-          "days_worked": 34,
-          "rpd": 1744.3
-        },
-        {
           "employee": "Isabella Teodoro",
           "brand": "Holden Timeless Beauty",
           "region": "West Coast",
@@ -11350,32 +11336,18 @@
           "rpd": 1030.55
         },
         {
-          "employee": "Amelia Noto",
+          "employee": "Grace Canavan",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 0,
-          "visits": 0,
-          "rpv": null,
-          "rebooked_rate": null,
-          "completed_rate": null,
-          "days_worked": 0,
-          "rpd": null
-        },
-        {
-          "employee": "Madison Avila",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 45022.05,
-          "visits": 48,
-          "rpv": 937.96,
-          "rebooked_rate": 0.3125,
-          "completed_rate": 0.5854,
-          "days_worked": 22,
-          "rpd": 2046.46
+          "revenue": 57916.61,
+          "visits": 84,
+          "rpv": 689.48,
+          "rebooked_rate": 0.506,
+          "completed_rate": 0.7094,
+          "days_worked": 34,
+          "rpd": 1703.43
         },
         {
           "employee": "Ashley Fennell",
@@ -11406,18 +11378,46 @@
           "rpd": 2490.89
         },
         {
+          "employee": "Amelia Noto",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 0,
+          "visits": 0,
+          "rpv": null,
+          "rebooked_rate": null,
+          "completed_rate": null,
+          "days_worked": 0,
+          "rpd": null
+        },
+        {
+          "employee": "Madison Avila",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 43632.42,
+          "visits": 48,
+          "rpv": 909.01,
+          "rebooked_rate": 0.3125,
+          "completed_rate": 0.5854,
+          "days_worked": 22,
+          "rpd": 1983.29
+        },
+        {
           "employee": "Rachael Mclean",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 80137,
+          "revenue": 78747.37,
           "visits": 64,
-          "rpv": 1252.14,
+          "rpv": 1230.43,
           "rebooked_rate": 0.25,
           "completed_rate": 0.6214,
           "days_worked": 22,
-          "rpd": 3642.59
+          "rpd": 3579.43
         },
         {
           "employee": "Ashley Chase",
@@ -11817,13 +11817,13 @@
           "region": "West Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 0.03,
+          "revenue": 0,
           "visits": 0,
           "rpv": null,
           "rebooked_rate": null,
           "completed_rate": null,
           "days_worked": 1,
-          "rpd": 0.03
+          "rpd": 0
         },
         {
           "employee": "Christina Hill",
@@ -12337,13 +12337,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 760559.91,
+          "revenue": 756050.44,
           "visits": 928,
-          "rpv": 819.57,
+          "rpv": 814.71,
           "rebooked_rate": 0.6575,
           "completed_rate": 0.6781,
           "days_worked": 117,
-          "rpd": 6500.51
+          "rpd": 6461.97
         },
         {
           "employee": "Jennifer Angilletta",
@@ -12444,34 +12444,6 @@
           "rpd": 4728.67
         },
         {
-          "employee": "Lindsay Korn",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 581518.62,
-          "visits": 666,
-          "rpv": 873.15,
-          "rebooked_rate": 0.5876,
-          "completed_rate": 0.6968,
-          "days_worked": 88,
-          "rpd": 6608.17
-        },
-        {
-          "employee": "Michelle Doran",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": true,
-          "revenue": 562780.63,
-          "visits": 635,
-          "rpv": 886.27,
-          "rebooked_rate": 0.8134,
-          "completed_rate": 0.6254,
-          "days_worked": 101,
-          "rpd": 5572.09
-        },
-        {
           "employee": "Meghan Dasher",
           "brand": "The Laser Center of Marin",
           "region": "West Coast",
@@ -12486,18 +12458,46 @@
           "rpd": 7337.48
         },
         {
+          "employee": "Lindsay Korn",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 577009.15,
+          "visits": 666,
+          "rpv": 866.38,
+          "rebooked_rate": 0.5876,
+          "completed_rate": 0.6968,
+          "days_worked": 88,
+          "rpd": 6556.92
+        },
+        {
+          "employee": "Michelle Doran",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": true,
+          "revenue": 558271.16,
+          "visits": 635,
+          "rpv": 879.17,
+          "rebooked_rate": 0.8134,
+          "completed_rate": 0.6254,
+          "days_worked": 101,
+          "rpd": 5527.44
+        },
+        {
           "employee": "Kaitlyn Morrison",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 546698.61,
+          "revenue": 542189.14,
           "visits": 694,
-          "rpv": 787.75,
+          "rpv": 781.25,
           "rebooked_rate": 0.637,
           "completed_rate": 0.6861,
           "days_worked": 115,
-          "rpd": 4753.9
+          "rpd": 4714.69
         },
         {
           "employee": "Alison Chiques",
@@ -12570,20 +12570,6 @@
           "rpd": 7593.44
         },
         {
-          "employee": "Natalie Phipps",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 489513.4,
-          "visits": 598,
-          "rpv": 818.58,
-          "rebooked_rate": 0.6562,
-          "completed_rate": 0.6552,
-          "days_worked": 90,
-          "rpd": 5439.04
-        },
-        {
           "employee": "Dana Dendinger",
           "brand": "Anne Therese Aesthetic Medicine",
           "region": "East Coast",
@@ -12598,6 +12584,20 @@
           "rpd": 4142.86
         },
         {
+          "employee": "Natalie Phipps",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 485003.93,
+          "visits": 598,
+          "rpv": 811.04,
+          "rebooked_rate": 0.6562,
+          "completed_rate": 0.6552,
+          "days_worked": 90,
+          "rpd": 5388.93
+        },
+        {
           "employee": "Tanya Lawson",
           "brand": "Inbloom Health and Medispa",
           "region": "East Coast",
@@ -12610,20 +12610,6 @@
           "completed_rate": 0.6274,
           "days_worked": 180,
           "rpd": 3141.47
-        },
-        {
-          "employee": "Jenna Poel",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 503836.79,
-          "visits": 689,
-          "rpv": 731.26,
-          "rebooked_rate": 0.6187,
-          "completed_rate": 0.7122,
-          "days_worked": 123,
-          "rpd": 4096.23
         },
         {
           "employee": "Katie Wilson",
@@ -12652,6 +12638,20 @@
           "completed_rate": 0.7084,
           "days_worked": 106,
           "rpd": 4525.63
+        },
+        {
+          "employee": "Jenna Poel",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 499327.32,
+          "visits": 689,
+          "rpv": 724.71,
+          "rebooked_rate": 0.6187,
+          "completed_rate": 0.7122,
+          "days_worked": 123,
+          "rpd": 4059.57
         },
         {
           "employee": "Lisa Leung",
@@ -12780,34 +12780,6 @@
           "rpd": 6912.29
         },
         {
-          "employee": "Maquela Barron",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 390779.71,
-          "visits": 955,
-          "rpv": 409.19,
-          "rebooked_rate": 0.7028,
-          "completed_rate": 0.7425,
-          "days_worked": 147,
-          "rpd": 2658.37
-        },
-        {
-          "employee": "Maria Campagnone",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 407445.02,
-          "visits": 582,
-          "rpv": 700.08,
-          "rebooked_rate": 0.613,
-          "completed_rate": 0.721,
-          "days_worked": 115,
-          "rpd": 3543
-        },
-        {
           "employee": "Jason Rivera-Muscari",
           "brand": "Flawless",
           "region": "West Coast",
@@ -12848,6 +12820,34 @@
           "completed_rate": 0.6685,
           "days_worked": 98,
           "rpd": 3909.21
+        },
+        {
+          "employee": "Maquela Barron",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 386270.24,
+          "visits": 955,
+          "rpv": 404.47,
+          "rebooked_rate": 0.7028,
+          "completed_rate": 0.7425,
+          "days_worked": 147,
+          "rpd": 2627.69
+        },
+        {
+          "employee": "Maria Campagnone",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 402935.55,
+          "visits": 582,
+          "rpv": 692.33,
+          "rebooked_rate": 0.613,
+          "completed_rate": 0.721,
+          "days_worked": 115,
+          "rpd": 3503.79
         },
         {
           "employee": "Mckenzie Barnes",
@@ -12892,20 +12892,6 @@
           "rpd": 7414.4
         },
         {
-          "employee": "Erin Froio",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 395575.69,
-          "visits": 718,
-          "rpv": 550.94,
-          "rebooked_rate": 0.6918,
-          "completed_rate": 0.6821,
-          "days_worked": 116,
-          "rpd": 3410.14
-        },
-        {
           "employee": "Gillian Pfaff",
           "brand": "LexRX",
           "region": "East Coast",
@@ -12920,18 +12906,32 @@
           "rpd": 2543.07
         },
         {
+          "employee": "Erin Froio",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 391066.22,
+          "visits": 718,
+          "rpv": 544.66,
+          "rebooked_rate": 0.6918,
+          "completed_rate": 0.6821,
+          "days_worked": 116,
+          "rpd": 3371.26
+        },
+        {
           "employee": "Allison Mcaniff",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 399037.75,
+          "revenue": 394528.28,
           "visits": 668,
-          "rpv": 597.36,
+          "rpv": 590.61,
           "rebooked_rate": 0.6111,
           "completed_rate": 0.7141,
           "days_worked": 115,
-          "rpd": 3469.89
+          "rpd": 3430.68
         },
         {
           "employee": "Catherine Borrego",
@@ -13345,13 +13345,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 201156.03,
+          "revenue": 196646.56,
           "visits": 478,
-          "rpv": 420.83,
+          "rpv": 411.39,
           "rebooked_rate": 0.6981,
           "completed_rate": 0.6964,
           "days_worked": 95,
-          "rpd": 2117.43
+          "rpd": 2069.96
         },
         {
           "employee": "Andrea Lord",
@@ -13513,13 +13513,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 148979.25,
+          "revenue": 145724.4,
           "visits": 419,
-          "rpv": 355.56,
+          "rpv": 347.79,
           "rebooked_rate": 0.6455,
           "completed_rate": 0.7323,
           "days_worked": 51,
-          "rpd": 2921.16
+          "rpd": 2857.34
         },
         {
           "employee": "Lisa Leblanc",
@@ -13564,20 +13564,6 @@
           "rpd": 1036.67
         },
         {
-          "employee": "Grace Canavan",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 0,
-          "visits": 0,
-          "rpv": null,
-          "rebooked_rate": null,
-          "completed_rate": null,
-          "days_worked": 0,
-          "rpd": null
-        },
-        {
           "employee": "Isabella Teodoro",
           "brand": "Holden Timeless Beauty",
           "region": "West Coast",
@@ -13592,32 +13578,18 @@
           "rpd": 1138.2
         },
         {
-          "employee": "Amelia Noto",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 86194.45,
-          "visits": 140,
-          "rpv": 615.67,
-          "rebooked_rate": 0.4882,
-          "completed_rate": 0.8145,
-          "days_worked": 47,
-          "rpd": 1833.92
-        },
-        {
-          "employee": "Madison Avila",
+          "employee": "Grace Canavan",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
           "revenue": 0,
-          "visits": 1,
-          "rpv": 0,
-          "rebooked_rate": 0,
-          "completed_rate": 1,
-          "days_worked": 1,
-          "rpd": 0
+          "visits": 0,
+          "rpv": null,
+          "rebooked_rate": null,
+          "completed_rate": null,
+          "days_worked": 0,
+          "rpd": null
         },
         {
           "employee": "Ashley Fennell",
@@ -13646,6 +13618,34 @@
           "completed_rate": 0.9534,
           "days_worked": 17,
           "rpd": 1990.67
+        },
+        {
+          "employee": "Amelia Noto",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 81684.98,
+          "visits": 140,
+          "rpv": 583.46,
+          "rebooked_rate": 0.4882,
+          "completed_rate": 0.8145,
+          "days_worked": 47,
+          "rpd": 1737.98
+        },
+        {
+          "employee": "Madison Avila",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 0,
+          "visits": 1,
+          "rpv": 0,
+          "rebooked_rate": 0,
+          "completed_rate": 1,
+          "days_worked": 1,
+          "rpd": 0
         },
         {
           "employee": "Rachael Mclean",
@@ -14579,13 +14579,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 630428.23,
+          "revenue": 624489.32,
           "visits": 708,
-          "rpv": 890.44,
+          "rpv": 882.05,
           "rebooked_rate": 0.6473,
           "completed_rate": 0.5929,
           "days_worked": 88,
-          "rpd": 7163.96
+          "rpd": 7096.47
         },
         {
           "employee": "Jennifer Angilletta",
@@ -14686,34 +14686,6 @@
           "rpd": 4936.76
         },
         {
-          "employee": "Lindsay Korn",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 475628.66,
-          "visits": 539,
-          "rpv": 882.43,
-          "rebooked_rate": 0.6155,
-          "completed_rate": 0.6229,
-          "days_worked": 69,
-          "rpd": 6893.17
-        },
-        {
-          "employee": "Michelle Doran",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": true,
-          "revenue": 489708.84,
-          "visits": 503,
-          "rpv": 973.58,
-          "rebooked_rate": 0.818,
-          "completed_rate": 0.5617,
-          "days_worked": 74,
-          "rpd": 6617.69
-        },
-        {
           "employee": "Meghan Dasher",
           "brand": "The Laser Center of Marin",
           "region": "West Coast",
@@ -14728,18 +14700,46 @@
           "rpd": 7851.89
         },
         {
+          "employee": "Lindsay Korn",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 469689.75,
+          "visits": 539,
+          "rpv": 871.41,
+          "rebooked_rate": 0.6155,
+          "completed_rate": 0.6229,
+          "days_worked": 69,
+          "rpd": 6807.1
+        },
+        {
+          "employee": "Michelle Doran",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": true,
+          "revenue": 483769.93,
+          "visits": 503,
+          "rpv": 961.77,
+          "rebooked_rate": 0.818,
+          "completed_rate": 0.5617,
+          "days_worked": 74,
+          "rpd": 6537.43
+        },
+        {
           "employee": "Kaitlyn Morrison",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 477180.09,
+          "revenue": 471241.18,
           "visits": 592,
-          "rpv": 806.05,
+          "rpv": 796.02,
           "rebooked_rate": 0.5808,
           "completed_rate": 0.6181,
           "days_worked": 94,
-          "rpd": 5076.38
+          "rpd": 5013.2
         },
         {
           "employee": "Alison Chiques",
@@ -14812,20 +14812,6 @@
           "rpd": 8542.96
         },
         {
-          "employee": "Natalie Phipps",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 473545.21,
-          "visits": 560,
-          "rpv": 845.62,
-          "rebooked_rate": 0.6205,
-          "completed_rate": 0.6271,
-          "days_worked": 84,
-          "rpd": 5637.44
-        },
-        {
           "employee": "Dana Dendinger",
           "brand": "Anne Therese Aesthetic Medicine",
           "region": "East Coast",
@@ -14840,6 +14826,20 @@
           "rpd": 4156.21
         },
         {
+          "employee": "Natalie Phipps",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 467606.3,
+          "visits": 560,
+          "rpv": 835.01,
+          "rebooked_rate": 0.6205,
+          "completed_rate": 0.6271,
+          "days_worked": 84,
+          "rpd": 5566.74
+        },
+        {
           "employee": "Tanya Lawson",
           "brand": "Inbloom Health and Medispa",
           "region": "East Coast",
@@ -14852,20 +14852,6 @@
           "completed_rate": 0.5725,
           "days_worked": 159,
           "rpd": 2127.85
-        },
-        {
-          "employee": "Jenna Poel",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 389087.31,
-          "visits": 507,
-          "rpv": 767.43,
-          "rebooked_rate": 0.6312,
-          "completed_rate": 0.6448,
-          "days_worked": 95,
-          "rpd": 4095.66
         },
         {
           "employee": "Katie Wilson",
@@ -14894,6 +14880,20 @@
           "completed_rate": 0.6647,
           "days_worked": 86,
           "rpd": 4753.49
+        },
+        {
+          "employee": "Jenna Poel",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 383148.4,
+          "visits": 507,
+          "rpv": 755.72,
+          "rebooked_rate": 0.6312,
+          "completed_rate": 0.6448,
+          "days_worked": 95,
+          "rpd": 4033.14
         },
         {
           "employee": "Lisa Leung",
@@ -15022,34 +15022,6 @@
           "rpd": 7995.73
         },
         {
-          "employee": "Maquela Barron",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 371491.33,
-          "visits": 882,
-          "rpv": 421.19,
-          "rebooked_rate": 0.7267,
-          "completed_rate": 0.7085,
-          "days_worked": 106,
-          "rpd": 3504.64
-        },
-        {
-          "employee": "Maria Campagnone",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 354019.01,
-          "visits": 421,
-          "rpv": 840.9,
-          "rebooked_rate": 0.6235,
-          "completed_rate": 0.6236,
-          "days_worked": 91,
-          "rpd": 3890.32
-        },
-        {
           "employee": "Jason Rivera-Muscari",
           "brand": "Flawless",
           "region": "West Coast",
@@ -15090,6 +15062,34 @@
           "completed_rate": 0.6271,
           "days_worked": 88,
           "rpd": 4236.53
+        },
+        {
+          "employee": "Maquela Barron",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 365552.42,
+          "visits": 882,
+          "rpv": 414.46,
+          "rebooked_rate": 0.7267,
+          "completed_rate": 0.7085,
+          "days_worked": 106,
+          "rpd": 3448.61
+        },
+        {
+          "employee": "Maria Campagnone",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 348080.1,
+          "visits": 421,
+          "rpv": 826.79,
+          "rebooked_rate": 0.6235,
+          "completed_rate": 0.6236,
+          "days_worked": 91,
+          "rpd": 3825.06
         },
         {
           "employee": "Mckenzie Barnes",
@@ -15134,20 +15134,6 @@
           "rpd": 8834.26
         },
         {
-          "employee": "Erin Froio",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 312252.23,
-          "visits": 580,
-          "rpv": 538.37,
-          "rebooked_rate": 0.6771,
-          "completed_rate": 0.6975,
-          "days_worked": 103,
-          "rpd": 3031.58
-        },
-        {
           "employee": "Gillian Pfaff",
           "brand": "LexRX",
           "region": "East Coast",
@@ -15162,18 +15148,32 @@
           "rpd": 3526.38
         },
         {
+          "employee": "Erin Froio",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 306313.32,
+          "visits": 580,
+          "rpv": 528.13,
+          "rebooked_rate": 0.6771,
+          "completed_rate": 0.6975,
+          "days_worked": 103,
+          "rpd": 2973.92
+        },
+        {
           "employee": "Allison Mcaniff",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 294672.19,
+          "revenue": 288733.28,
           "visits": 433,
-          "rpv": 680.54,
+          "rpv": 666.82,
           "rebooked_rate": 0.5613,
           "completed_rate": 0.6614,
           "days_worked": 88,
-          "rpd": 3348.55
+          "rpd": 3281.06
         },
         {
           "employee": "Catherine Borrego",
@@ -15587,13 +15587,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 122650.62,
+          "revenue": 116711.71,
           "visits": 188,
-          "rpv": 652.4,
+          "rpv": 620.81,
           "rebooked_rate": 0.6436,
           "completed_rate": 0.5322,
           "days_worked": 56,
-          "rpd": 2190.19
+          "rpd": 2084.14
         },
         {
           "employee": "Andrea Lord",
@@ -15806,20 +15806,6 @@
           "rpd": 1677.99
         },
         {
-          "employee": "Grace Canavan",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 96035.64,
-          "visits": 116,
-          "rpv": 827.89,
-          "rebooked_rate": 0.5319,
-          "completed_rate": 0.7206,
-          "days_worked": 47,
-          "rpd": 2043.31
-        },
-        {
           "employee": "Isabella Teodoro",
           "brand": "Holden Timeless Beauty",
           "region": "West Coast",
@@ -15834,32 +15820,18 @@
           "rpd": 1100.79
         },
         {
-          "employee": "Amelia Noto",
+          "employee": "Grace Canavan",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 0,
-          "visits": 0,
-          "rpv": null,
-          "rebooked_rate": null,
-          "completed_rate": null,
-          "days_worked": 0,
-          "rpd": null
-        },
-        {
-          "employee": "Madison Avila",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 85680.52,
-          "visits": 89,
-          "rpv": 962.7,
-          "rebooked_rate": 0.3146,
-          "completed_rate": 0.7354,
-          "days_worked": 38,
-          "rpd": 2254.75
+          "revenue": 90096.73,
+          "visits": 116,
+          "rpv": 776.7,
+          "rebooked_rate": 0.5319,
+          "completed_rate": 0.7206,
+          "days_worked": 47,
+          "rpd": 1916.95
         },
         {
           "employee": "Ashley Fennell",
@@ -15890,18 +15862,46 @@
           "rpd": 1743.89
         },
         {
+          "employee": "Amelia Noto",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 0,
+          "visits": 0,
+          "rpv": null,
+          "rebooked_rate": null,
+          "completed_rate": null,
+          "days_worked": 0,
+          "rpd": null
+        },
+        {
+          "employee": "Madison Avila",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 79741.61,
+          "visits": 89,
+          "rpv": 895.97,
+          "rebooked_rate": 0.3146,
+          "completed_rate": 0.7354,
+          "days_worked": 38,
+          "rpd": 2098.46
+        },
+        {
           "employee": "Rachael Mclean",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 80137,
+          "revenue": 78747.37,
           "visits": 64,
-          "rpv": 1252.14,
+          "rpv": 1230.43,
           "rebooked_rate": 0.25,
           "completed_rate": 0.6214,
           "days_worked": 22,
-          "rpd": 3642.59
+          "rpd": 3579.43
         },
         {
           "employee": "Ashley Chase",
@@ -16301,13 +16301,13 @@
           "region": "West Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 0.03,
+          "revenue": 0,
           "visits": 0,
           "rpv": null,
           "rebooked_rate": null,
           "completed_rate": null,
           "days_worked": 1,
-          "rpd": 0.03
+          "rpd": 0
         },
         {
           "employee": "Christina Hill",
@@ -16821,13 +16821,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 1390988.14,
+          "revenue": 1380539.77,
           "visits": 1636,
-          "rpv": 850.24,
+          "rpv": 843.85,
           "rebooked_rate": 0.6531,
           "completed_rate": 0.6412,
           "days_worked": 205,
-          "rpd": 6785.31
+          "rpd": 6734.34
         },
         {
           "employee": "Jennifer Angilletta",
@@ -16928,34 +16928,6 @@
           "rpd": 4826.49
         },
         {
-          "employee": "Lindsay Korn",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 1057147.28,
-          "visits": 1205,
-          "rpv": 877.3,
-          "rebooked_rate": 0.6001,
-          "completed_rate": 0.6638,
-          "days_worked": 157,
-          "rpd": 6733.42
-        },
-        {
-          "employee": "Michelle Doran",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": true,
-          "revenue": 1052489.47,
-          "visits": 1138,
-          "rpv": 924.86,
-          "rebooked_rate": 0.8154,
-          "completed_rate": 0.5972,
-          "days_worked": 175,
-          "rpd": 6014.23
-        },
-        {
           "employee": "Meghan Dasher",
           "brand": "The Laser Center of Marin",
           "region": "West Coast",
@@ -16970,18 +16942,46 @@
           "rpd": 7563.23
         },
         {
+          "employee": "Lindsay Korn",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 1046698.91,
+          "visits": 1205,
+          "rpv": 868.63,
+          "rebooked_rate": 0.6001,
+          "completed_rate": 0.6638,
+          "days_worked": 157,
+          "rpd": 6666.87
+        },
+        {
+          "employee": "Michelle Doran",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": true,
+          "revenue": 1042041.1,
+          "visits": 1138,
+          "rpv": 915.68,
+          "rebooked_rate": 0.8154,
+          "completed_rate": 0.5972,
+          "days_worked": 175,
+          "rpd": 5954.52
+        },
+        {
           "employee": "Kaitlyn Morrison",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 1023878.7,
+          "revenue": 1013430.33,
           "visits": 1286,
-          "rpv": 796.17,
+          "rpv": 788.05,
           "rebooked_rate": 0.6111,
           "completed_rate": 0.6548,
           "days_worked": 209,
-          "rpd": 4898.94
+          "rpd": 4848.95
         },
         {
           "employee": "Alison Chiques",
@@ -17054,20 +17054,6 @@
           "rpd": 7904.76
         },
         {
-          "employee": "Natalie Phipps",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 963058.61,
-          "visits": 1158,
-          "rpv": 831.66,
-          "rebooked_rate": 0.6389,
-          "completed_rate": 0.6416,
-          "days_worked": 174,
-          "rpd": 5534.82
-        },
-        {
           "employee": "Dana Dendinger",
           "brand": "Anne Therese Aesthetic Medicine",
           "region": "East Coast",
@@ -17082,6 +17068,20 @@
           "rpd": 4149.13
         },
         {
+          "employee": "Natalie Phipps",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 952610.24,
+          "visits": 1158,
+          "rpv": 822.63,
+          "rebooked_rate": 0.6389,
+          "completed_rate": 0.6416,
+          "days_worked": 174,
+          "rpd": 5474.77
+        },
+        {
           "employee": "Tanya Lawson",
           "brand": "Inbloom Health and Medispa",
           "region": "East Coast",
@@ -17094,20 +17094,6 @@
           "completed_rate": 0.6061,
           "days_worked": 339,
           "rpd": 2666.05
-        },
-        {
-          "employee": "Jenna Poel",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 892924.1,
-          "visits": 1196,
-          "rpv": 746.59,
-          "rebooked_rate": 0.624,
-          "completed_rate": 0.6836,
-          "days_worked": 218,
-          "rpd": 4095.98
         },
         {
           "employee": "Katie Wilson",
@@ -17136,6 +17122,20 @@
           "completed_rate": 0.689,
           "days_worked": 192,
           "rpd": 4627.69
+        },
+        {
+          "employee": "Jenna Poel",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 882475.73,
+          "visits": 1196,
+          "rpv": 737.86,
+          "rebooked_rate": 0.624,
+          "completed_rate": 0.6836,
+          "days_worked": 218,
+          "rpd": 4048.05
         },
         {
           "employee": "Lisa Leung",
@@ -17264,34 +17264,6 @@
           "rpd": 7485.88
         },
         {
-          "employee": "Maquela Barron",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 762271.04,
-          "visits": 1837,
-          "rpv": 414.95,
-          "rebooked_rate": 0.7143,
-          "completed_rate": 0.7262,
-          "days_worked": 253,
-          "rpd": 3012.93
-        },
-        {
-          "employee": "Maria Campagnone",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 761464.03,
-          "visits": 1003,
-          "rpv": 759.19,
-          "rebooked_rate": 0.6174,
-          "completed_rate": 0.6801,
-          "days_worked": 206,
-          "rpd": 3696.43
-        },
-        {
           "employee": "Jason Rivera-Muscari",
           "brand": "Flawless",
           "region": "West Coast",
@@ -17332,6 +17304,34 @@
           "completed_rate": 0.6491,
           "days_worked": 186,
           "rpd": 4064.07
+        },
+        {
+          "employee": "Maquela Barron",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 751822.67,
+          "visits": 1837,
+          "rpv": 409.27,
+          "rebooked_rate": 0.7143,
+          "completed_rate": 0.7262,
+          "days_worked": 253,
+          "rpd": 2971.63
+        },
+        {
+          "employee": "Maria Campagnone",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 751015.66,
+          "visits": 1003,
+          "rpv": 748.77,
+          "rebooked_rate": 0.6174,
+          "completed_rate": 0.6801,
+          "days_worked": 206,
+          "rpd": 3645.71
         },
         {
           "employee": "Mckenzie Barnes",
@@ -17376,20 +17376,6 @@
           "rpd": 8068.49
         },
         {
-          "employee": "Erin Froio",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 707827.92,
-          "visits": 1298,
-          "rpv": 545.32,
-          "rebooked_rate": 0.6852,
-          "completed_rate": 0.689,
-          "days_worked": 219,
-          "rpd": 3232.09
-        },
-        {
           "employee": "Gillian Pfaff",
           "brand": "LexRX",
           "region": "East Coast",
@@ -17404,18 +17390,32 @@
           "rpd": 3001.11
         },
         {
+          "employee": "Erin Froio",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 697379.55,
+          "visits": 1298,
+          "rpv": 537.27,
+          "rebooked_rate": 0.6852,
+          "completed_rate": 0.689,
+          "days_worked": 219,
+          "rpd": 3184.38
+        },
+        {
           "employee": "Allison Mcaniff",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 693709.94,
+          "revenue": 683261.57,
           "visits": 1101,
-          "rpv": 630.07,
+          "rpv": 620.58,
           "rebooked_rate": 0.5915,
           "completed_rate": 0.6934,
           "days_worked": 203,
-          "rpd": 3417.29
+          "rpd": 3365.82
         },
         {
           "employee": "Catherine Borrego",
@@ -17829,13 +17829,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 323806.65,
+          "revenue": 313358.28,
           "visits": 666,
-          "rpv": 486.2,
+          "rpv": 470.51,
           "rebooked_rate": 0.6827,
           "completed_rate": 0.65,
           "days_worked": 151,
-          "rpd": 2144.41
+          "rpd": 2075.22
         },
         {
           "employee": "Andrea Lord",
@@ -17997,13 +17997,13 @@
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 148979.25,
+          "revenue": 145724.4,
           "visits": 419,
-          "rpv": 355.56,
+          "rpv": 347.79,
           "rebooked_rate": 0.6455,
           "completed_rate": 0.7323,
           "days_worked": 51,
-          "rpd": 2921.16
+          "rpd": 2857.34
         },
         {
           "employee": "Lisa Leblanc",
@@ -18048,20 +18048,6 @@
           "rpd": 1349.11
         },
         {
-          "employee": "Grace Canavan",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 96035.64,
-          "visits": 116,
-          "rpv": 827.89,
-          "rebooked_rate": 0.5319,
-          "completed_rate": 0.7206,
-          "days_worked": 47,
-          "rpd": 2043.31
-        },
-        {
           "employee": "Isabella Teodoro",
           "brand": "Holden Timeless Beauty",
           "region": "West Coast",
@@ -18076,32 +18062,18 @@
           "rpd": 1119.71
         },
         {
-          "employee": "Amelia Noto",
+          "employee": "Grace Canavan",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 86194.45,
-          "visits": 140,
-          "rpv": 615.67,
-          "rebooked_rate": 0.4882,
-          "completed_rate": 0.8145,
+          "revenue": 90096.73,
+          "visits": 116,
+          "rpv": 776.7,
+          "rebooked_rate": 0.5319,
+          "completed_rate": 0.7206,
           "days_worked": 47,
-          "rpd": 1833.92
-        },
-        {
-          "employee": "Madison Avila",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Injectors",
-          "partner": false,
-          "revenue": 85680.52,
-          "visits": 90,
-          "rpv": 952.01,
-          "rebooked_rate": 0.3111,
-          "completed_rate": 0.7384,
-          "days_worked": 39,
-          "rpd": 2196.94
+          "rpd": 1916.95
         },
         {
           "employee": "Ashley Fennell",
@@ -18132,18 +18104,46 @@
           "rpd": 1837.12
         },
         {
+          "employee": "Amelia Noto",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 81684.98,
+          "visits": 140,
+          "rpv": 583.46,
+          "rebooked_rate": 0.4882,
+          "completed_rate": 0.8145,
+          "days_worked": 47,
+          "rpd": 1737.98
+        },
+        {
+          "employee": "Madison Avila",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Injectors",
+          "partner": false,
+          "revenue": 79741.61,
+          "visits": 90,
+          "rpv": 886.02,
+          "rebooked_rate": 0.3111,
+          "completed_rate": 0.7384,
+          "days_worked": 39,
+          "rpd": 2044.66
+        },
+        {
           "employee": "Rachael Mclean",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 80137,
+          "revenue": 78747.37,
           "visits": 64,
-          "rpv": 1252.14,
+          "rpv": 1230.43,
           "rebooked_rate": 0.25,
           "completed_rate": 0.6214,
           "days_worked": 22,
-          "rpd": 3642.59
+          "rpd": 3579.43
         },
         {
           "employee": "Ashley Chase",
@@ -18543,13 +18543,13 @@
           "region": "West Coast",
           "department": "Injectors",
           "partner": false,
-          "revenue": 1383.4,
+          "revenue": 1383.37,
           "visits": 4,
-          "rpv": 345.85,
+          "rpv": 345.84,
           "rebooked_rate": 0,
           "completed_rate": 0,
           "days_worked": 5,
-          "rpd": 276.68
+          "rpd": 276.67
         },
         {
           "employee": "Christina Hill",
@@ -22448,13 +22448,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 7265.57,
+          "revenue": 7240.2,
           "visits": 17,
-          "rpv": 427.39,
+          "rpv": 425.89,
           "rebooked_rate": 0.7059,
           "completed_rate": 0.2615,
           "days_worked": 5,
-          "rpd": 1453.11,
+          "rpd": 1448.04,
           "revenue_lm": 18420.96
         },
         {
@@ -22463,13 +22463,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 6777.49,
+          "revenue": 6752.12,
           "visits": 13,
-          "rpv": 521.35,
+          "rpv": 519.39,
           "rebooked_rate": 0.7692,
           "completed_rate": 0.3023,
           "days_worked": 5,
-          "rpd": 1355.5,
+          "rpd": 1350.42,
           "revenue_lm": 14622
         },
         {
@@ -22478,13 +22478,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 5831.06,
+          "revenue": 5805.69,
           "visits": 15,
-          "rpv": 388.74,
+          "rpv": 387.05,
           "rebooked_rate": 0.6667,
           "completed_rate": 0.2459,
           "days_worked": 4,
-          "rpd": 1457.77,
+          "rpd": 1451.42,
           "revenue_lm": 14397.29
         },
         {
@@ -22493,13 +22493,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 5354.74,
+          "revenue": 5329.37,
           "visits": 8,
-          "rpv": 669.34,
+          "rpv": 666.17,
           "rebooked_rate": 0.625,
           "completed_rate": 0.1379,
           "days_worked": 4,
-          "rpd": 1338.69,
+          "rpd": 1332.34,
           "revenue_lm": 16697.81
         },
         {
@@ -22518,21 +22518,6 @@
           "revenue_lm": 32265.64
         },
         {
-          "employee": "Carolyn Murphy",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 4896.85,
-          "visits": 10,
-          "rpv": 489.69,
-          "rebooked_rate": 0.7,
-          "completed_rate": 0.1695,
-          "days_worked": 2,
-          "rpd": 2448.43,
-          "revenue_lm": 14883.97
-        },
-        {
           "employee": "Gabrielle Smith",
           "brand": "Mint & Needle",
           "region": "East Coast",
@@ -22548,18 +22533,33 @@
           "revenue_lm": 16938.27
         },
         {
+          "employee": "Carolyn Murphy",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 4871.48,
+          "visits": 10,
+          "rpv": 487.15,
+          "rebooked_rate": 0.7,
+          "completed_rate": 0.1695,
+          "days_worked": 2,
+          "rpd": 2435.74,
+          "revenue_lm": 14883.97
+        },
+        {
           "employee": "Joy Vega",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 4698.59,
+          "revenue": 4673.22,
           "visits": 11,
-          "rpv": 427.14,
+          "rpv": 424.84,
           "rebooked_rate": 0.9091,
           "completed_rate": 0.1692,
           "days_worked": 4,
-          "rpd": 1174.65,
+          "rpd": 1168.3,
           "revenue_lm": 18787.51
         },
         {
@@ -22613,13 +22613,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 4229.76,
+          "revenue": 4204.39,
           "visits": 12,
-          "rpv": 352.48,
+          "rpv": 350.37,
           "rebooked_rate": 0.9167,
           "completed_rate": 0.1538,
           "days_worked": 5,
-          "rpd": 845.95,
+          "rpd": 840.88,
           "revenue_lm": 9449.52
         },
         {
@@ -22628,13 +22628,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 3843.42,
+          "revenue": 3818.05,
           "visits": 10,
-          "rpv": 384.34,
+          "rpv": 381.8,
           "rebooked_rate": 0.7,
           "completed_rate": 0.1961,
           "days_worked": 2,
-          "rpd": 1921.71,
+          "rpd": 1909.02,
           "revenue_lm": 10028.23
         },
         {
@@ -22643,13 +22643,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 3798.17,
+          "revenue": 3772.8,
           "visits": 2,
-          "rpv": 1899.09,
+          "rpv": 1886.4,
           "rebooked_rate": 1,
           "completed_rate": 0.0541,
           "days_worked": 2,
-          "rpd": 1899.09,
+          "rpd": 1886.4,
           "revenue_lm": 11735.51
         },
         {
@@ -22658,13 +22658,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 3733.73,
+          "revenue": 3708.36,
           "visits": 9,
-          "rpv": 414.86,
+          "rpv": 412.04,
           "rebooked_rate": 0.8889,
           "completed_rate": 0.2368,
           "days_worked": 3,
-          "rpd": 1244.58,
+          "rpd": 1236.12,
           "revenue_lm": 16169.6
         },
         {
@@ -22718,13 +22718,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 2534.17,
+          "revenue": 2508.8,
           "visits": 6,
-          "rpv": 422.36,
+          "rpv": 418.13,
           "rebooked_rate": 0.8333,
           "completed_rate": 0.2727,
           "days_worked": 2,
-          "rpd": 1267.09,
+          "rpd": 1254.4,
           "revenue_lm": 5308.21
         },
         {
@@ -23050,13 +23050,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 89439.94,
+          "revenue": 86185.09,
           "visits": 207,
-          "rpv": 432.08,
+          "rpv": 416.35,
           "rebooked_rate": 0.6602,
           "completed_rate": 0.671,
           "days_worked": 57,
-          "rpd": 1569.12
+          "rpd": 1512.02
         },
         {
           "employee": "Jules Lauria",
@@ -23064,13 +23064,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 79914.37,
+          "revenue": 76659.52,
           "visits": 190,
-          "rpv": 420.6,
+          "rpv": 403.47,
           "rebooked_rate": 0.617,
           "completed_rate": 0.7015,
           "days_worked": 55,
-          "rpd": 1452.99
+          "rpd": 1393.81
         },
         {
           "employee": "Franki Gasparini",
@@ -23078,27 +23078,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 70887.04,
+          "revenue": 67632.19,
           "visits": 165,
-          "rpv": 429.62,
+          "rpv": 409.89,
           "rebooked_rate": 0.6442,
           "completed_rate": 0.682,
           "days_worked": 45,
-          "rpd": 1575.27
-        },
-        {
-          "employee": "Joy Vega",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 68268.66,
-          "visits": 179,
-          "rpv": 381.39,
-          "rebooked_rate": 0.5978,
-          "completed_rate": 0.6704,
-          "days_worked": 51,
-          "rpd": 1338.6
+          "rpd": 1502.94
         },
         {
           "employee": "Nicole Teta",
@@ -23115,18 +23101,32 @@
           "rpd": 1249.16
         },
         {
+          "employee": "Joy Vega",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 65013.81,
+          "visits": 179,
+          "rpv": 363.21,
+          "rebooked_rate": 0.5978,
+          "completed_rate": 0.6704,
+          "days_worked": 51,
+          "rpd": 1274.78
+        },
+        {
           "employee": "Monique Senarian",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 72293.37,
+          "revenue": 69038.52,
           "visits": 162,
-          "rpv": 446.26,
+          "rpv": 426.16,
           "rebooked_rate": 0.675,
           "completed_rate": 0.7207,
           "days_worked": 36,
-          "rpd": 2008.15
+          "rpd": 1917.74
         },
         {
           "employee": "Carolyn Murphy",
@@ -23134,27 +23134,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 57859.16,
+          "revenue": 54604.31,
           "visits": 131,
-          "rpv": 441.67,
+          "rpv": 416.83,
           "rebooked_rate": 0.7209,
           "completed_rate": 0.6862,
           "days_worked": 34,
-          "rpd": 1701.74
-        },
-        {
-          "employee": "Courtney Boulay",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 66296.17,
-          "visits": 174,
-          "rpv": 381.01,
-          "rebooked_rate": 0.6763,
-          "completed_rate": 0.7208,
-          "days_worked": 43,
-          "rpd": 1541.77
+          "rpd": 1606.01
         },
         {
           "employee": "Kimberly Minor",
@@ -23171,18 +23157,32 @@
           "rpd": 1007.23
         },
         {
+          "employee": "Courtney Boulay",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 63041.32,
+          "visits": 174,
+          "rpv": 362.31,
+          "rebooked_rate": 0.6763,
+          "completed_rate": 0.7208,
+          "days_worked": 43,
+          "rpd": 1466.08
+        },
+        {
           "employee": "Danielle Norris",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 53411.48,
+          "revenue": 50156.63,
           "visits": 115,
-          "rpv": 464.45,
+          "rpv": 436.14,
           "rebooked_rate": 0.6228,
           "completed_rate": 0.6196,
           "days_worked": 37,
-          "rpd": 1443.55
+          "rpd": 1355.58
         },
         {
           "employee": "Emily Citro",
@@ -23190,13 +23190,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 68051.77,
+          "revenue": 64796.92,
           "visits": 160,
-          "rpv": 425.32,
+          "rpv": 404.98,
           "rebooked_rate": 0.5375,
           "completed_rate": 0.9756,
           "days_worked": 52,
-          "rpd": 1308.69
+          "rpd": 1246.09
         },
         {
           "employee": "Catherina Riehl-Cawi",
@@ -23213,34 +23213,6 @@
           "rpd": 1045.64
         },
         {
-          "employee": "Adriana Bolduc",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 53449.26,
-          "visits": 110,
-          "rpv": 485.9,
-          "rebooked_rate": 0.6364,
-          "completed_rate": 0.7971,
-          "days_worked": 41,
-          "rpd": 1303.64
-        },
-        {
-          "employee": "Patricia Tavella",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 55601.81,
-          "visits": 205,
-          "rpv": 271.23,
-          "rebooked_rate": 0.7902,
-          "completed_rate": 0.6766,
-          "days_worked": 43,
-          "rpd": 1293.07
-        },
-        {
           "employee": "Alexandria Flores",
           "brand": "Esthetics Center",
           "region": "West Coast",
@@ -23255,6 +23227,20 @@
           "rpd": 994.08
         },
         {
+          "employee": "Adriana Bolduc",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 50194.41,
+          "visits": 110,
+          "rpv": 456.31,
+          "rebooked_rate": 0.6364,
+          "completed_rate": 0.7971,
+          "days_worked": 41,
+          "rpd": 1224.25
+        },
+        {
           "employee": "Olivia Duncan",
           "brand": "Prive",
           "region": "East Coast",
@@ -23267,6 +23253,20 @@
           "completed_rate": 0.9848,
           "days_worked": 44,
           "rpd": 984.45
+        },
+        {
+          "employee": "Patricia Tavella",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 52346.96,
+          "visits": 205,
+          "rpv": 255.35,
+          "rebooked_rate": 0.7902,
+          "completed_rate": 0.6766,
+          "days_worked": 43,
+          "rpd": 1217.37
         },
         {
           "employee": "Lorilee Wagner",
@@ -23330,13 +23330,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 28859.7,
+          "revenue": 25604.85,
           "visits": 36,
-          "rpv": 801.66,
+          "rpv": 711.25,
           "rebooked_rate": 0.6471,
           "completed_rate": 0.5862,
           "days_worked": 18,
-          "rpd": 1603.32
+          "rpd": 1422.49
         },
         {
           "employee": "Janelle Romero-Otero",
@@ -23766,13 +23766,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 97748.69,
+          "revenue": 96494.06,
           "visits": 242,
-          "rpv": 403.92,
+          "rpv": 398.74,
           "rebooked_rate": 0.7384,
           "completed_rate": 0.7096,
           "days_worked": 67,
-          "rpd": 1458.94
+          "rpd": 1440.21
         },
         {
           "employee": "Jules Lauria",
@@ -23780,13 +23780,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 83457.23,
+          "revenue": 82202.6,
           "visits": 208,
-          "rpv": 401.24,
+          "rpv": 395.2,
           "rebooked_rate": 0.6505,
           "completed_rate": 0.7079,
           "days_worked": 54,
-          "rpd": 1545.5
+          "rpd": 1522.27
         },
         {
           "employee": "Franki Gasparini",
@@ -23794,27 +23794,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 79235.8,
+          "revenue": 77981.17,
           "visits": 214,
-          "rpv": 370.26,
+          "rpv": 364.4,
           "rebooked_rate": 0.654,
           "completed_rate": 0.7482,
           "days_worked": 49,
-          "rpd": 1617.06
-        },
-        {
-          "employee": "Joy Vega",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 73552.64,
-          "visits": 201,
-          "rpv": 365.93,
-          "rebooked_rate": 0.6935,
-          "completed_rate": 0.7595,
-          "days_worked": 58,
-          "rpd": 1268.15
+          "rpd": 1591.45
         },
         {
           "employee": "Nicole Teta",
@@ -23831,18 +23817,32 @@
           "rpd": 1259.01
         },
         {
+          "employee": "Joy Vega",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 72298.01,
+          "visits": 201,
+          "rpv": 359.69,
+          "rebooked_rate": 0.6935,
+          "completed_rate": 0.7595,
+          "days_worked": 58,
+          "rpd": 1246.52
+        },
+        {
           "employee": "Monique Senarian",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 71517.08,
+          "revenue": 70262.45,
           "visits": 162,
-          "rpv": 441.46,
+          "rpv": 433.72,
           "rebooked_rate": 0.7716,
           "completed_rate": 0.733,
           "days_worked": 31,
-          "rpd": 2307
+          "rpd": 2266.53
         },
         {
           "employee": "Carolyn Murphy",
@@ -23850,27 +23850,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 76210.4,
+          "revenue": 74955.77,
           "visits": 177,
-          "rpv": 430.57,
+          "rpv": 423.48,
           "rebooked_rate": 0.6337,
           "completed_rate": 0.7167,
           "days_worked": 50,
-          "rpd": 1524.21
-        },
-        {
-          "employee": "Courtney Boulay",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 72771.6,
-          "visits": 199,
-          "rpv": 365.69,
-          "rebooked_rate": 0.6888,
-          "completed_rate": 0.7286,
-          "days_worked": 53,
-          "rpd": 1373.05
+          "rpd": 1499.12
         },
         {
           "employee": "Kimberly Minor",
@@ -23887,18 +23873,32 @@
           "rpd": 1192.61
         },
         {
+          "employee": "Courtney Boulay",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 71516.97,
+          "visits": 199,
+          "rpv": 359.38,
+          "rebooked_rate": 0.6888,
+          "completed_rate": 0.7286,
+          "days_worked": 53,
+          "rpd": 1349.38
+        },
+        {
           "employee": "Danielle Norris",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 65302.89,
+          "revenue": 64048.26,
           "visits": 151,
-          "rpv": 432.47,
+          "rpv": 424.16,
           "rebooked_rate": 0.6933,
           "completed_rate": 0.7538,
           "days_worked": 48,
-          "rpd": 1360.48
+          "rpd": 1334.34
         },
         {
           "employee": "Emily Citro",
@@ -23906,13 +23906,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 79114.03,
+          "revenue": 77859.4,
           "visits": 202,
-          "rpv": 391.65,
+          "rpv": 385.44,
           "rebooked_rate": 0.4604,
           "completed_rate": 0.9758,
           "days_worked": 60,
-          "rpd": 1318.57
+          "rpd": 1297.66
         },
         {
           "employee": "Catherina Riehl-Cawi",
@@ -23929,34 +23929,6 @@
           "rpd": 1252.82
         },
         {
-          "employee": "Adriana Bolduc",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 58778.25,
-          "visits": 128,
-          "rpv": 459.21,
-          "rebooked_rate": 0.624,
-          "completed_rate": 0.7862,
-          "days_worked": 44,
-          "rpd": 1335.87
-        },
-        {
-          "employee": "Patricia Tavella",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 56168.26,
-          "visits": 206,
-          "rpv": 272.66,
-          "rebooked_rate": 0.8835,
-          "completed_rate": 0.671,
-          "days_worked": 40,
-          "rpd": 1404.21
-        },
-        {
           "employee": "Alexandria Flores",
           "brand": "Esthetics Center",
           "region": "West Coast",
@@ -23971,6 +23943,20 @@
           "rpd": 1074.24
         },
         {
+          "employee": "Adriana Bolduc",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 57523.62,
+          "visits": 128,
+          "rpv": 449.4,
+          "rebooked_rate": 0.624,
+          "completed_rate": 0.7862,
+          "days_worked": 44,
+          "rpd": 1307.35
+        },
+        {
           "employee": "Olivia Duncan",
           "brand": "Prive",
           "region": "East Coast",
@@ -23983,6 +23969,20 @@
           "completed_rate": 0.9522,
           "days_worked": 55,
           "rpd": 834.87
+        },
+        {
+          "employee": "Patricia Tavella",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 54913.63,
+          "visits": 206,
+          "rpv": 266.57,
+          "rebooked_rate": 0.8835,
+          "completed_rate": 0.671,
+          "days_worked": 40,
+          "rpd": 1372.84
         },
         {
           "employee": "Lorilee Wagner",
@@ -24046,13 +24046,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 48981.19,
+          "revenue": 47726.56,
           "visits": 89,
-          "rpv": 550.35,
+          "rpv": 536.25,
           "rebooked_rate": 0.5862,
           "completed_rate": 0.7768,
           "days_worked": 35,
-          "rpd": 1399.46
+          "rpd": 1363.62
         },
         {
           "employee": "Janelle Romero-Otero",
@@ -24482,13 +24482,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 87976,
+          "revenue": 83426.73,
           "visits": 215,
-          "rpv": 409.19,
+          "rpv": 388.03,
           "rebooked_rate": 0.6636,
           "completed_rate": 0.7304,
           "days_worked": 57,
-          "rpd": 1543.44
+          "rpd": 1463.63
         },
         {
           "employee": "Jules Lauria",
@@ -24496,13 +24496,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 74458.26,
+          "revenue": 69908.99,
           "visits": 172,
-          "rpv": 432.9,
+          "rpv": 406.45,
           "rebooked_rate": 0.6105,
           "completed_rate": 0.6641,
           "days_worked": 50,
-          "rpd": 1489.17
+          "rpd": 1398.18
         },
         {
           "employee": "Franki Gasparini",
@@ -24510,27 +24510,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 80397.78,
+          "revenue": 75848.51,
           "visits": 206,
-          "rpv": 390.28,
+          "rpv": 368.2,
           "rebooked_rate": 0.6373,
           "completed_rate": 0.7208,
           "days_worked": 44,
-          "rpd": 1827.22
-        },
-        {
-          "employee": "Joy Vega",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 71270.11,
-          "visits": 189,
-          "rpv": 377.09,
-          "rebooked_rate": 0.5979,
-          "completed_rate": 0.7,
-          "days_worked": 52,
-          "rpd": 1370.58
+          "rpd": 1723.83
         },
         {
           "employee": "Nicole Teta",
@@ -24547,18 +24533,32 @@
           "rpd": 1341.46
         },
         {
+          "employee": "Joy Vega",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 66720.84,
+          "visits": 189,
+          "rpv": 353.02,
+          "rebooked_rate": 0.5979,
+          "completed_rate": 0.7,
+          "days_worked": 52,
+          "rpd": 1283.09
+        },
+        {
           "employee": "Monique Senarian",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 75429.26,
+          "revenue": 70879.99,
           "visits": 176,
-          "rpv": 428.58,
+          "rpv": 402.73,
           "rebooked_rate": 0.7076,
           "completed_rate": 0.6951,
           "days_worked": 39,
-          "rpd": 1934.08
+          "rpd": 1817.44
         },
         {
           "employee": "Carolyn Murphy",
@@ -24566,27 +24566,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 71873,
+          "revenue": 67323.73,
           "visits": 175,
-          "rpv": 410.7,
+          "rpv": 384.71,
           "rebooked_rate": 0.6879,
           "completed_rate": 0.6784,
           "days_worked": 46,
-          "rpd": 1562.46
-        },
-        {
-          "employee": "Courtney Boulay",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 71925.61,
-          "visits": 203,
-          "rpv": 354.31,
-          "rebooked_rate": 0.6782,
-          "completed_rate": 0.7426,
-          "days_worked": 51,
-          "rpd": 1410.31
+          "rpd": 1463.56
         },
         {
           "employee": "Kimberly Minor",
@@ -24603,18 +24589,32 @@
           "rpd": 1072.41
         },
         {
+          "employee": "Courtney Boulay",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 67376.34,
+          "visits": 203,
+          "rpv": 331.9,
+          "rebooked_rate": 0.6782,
+          "completed_rate": 0.7426,
+          "days_worked": 51,
+          "rpd": 1321.1
+        },
+        {
           "employee": "Danielle Norris",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 62958.87,
+          "revenue": 58409.6,
           "visits": 143,
-          "rpv": 440.27,
+          "rpv": 408.46,
           "rebooked_rate": 0.6713,
           "completed_rate": 0.7114,
           "days_worked": 45,
-          "rpd": 1399.09
+          "rpd": 1297.99
         },
         {
           "employee": "Emily Citro",
@@ -24622,13 +24622,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 48971.91,
+          "revenue": 44422.64,
           "visits": 127,
-          "rpv": 385.61,
+          "rpv": 349.78,
           "rebooked_rate": 0.4724,
           "completed_rate": 0.9549,
           "days_worked": 46,
-          "rpd": 1064.61
+          "rpd": 965.71
         },
         {
           "employee": "Catherina Riehl-Cawi",
@@ -24645,34 +24645,6 @@
           "rpd": 1228.85
         },
         {
-          "employee": "Adriana Bolduc",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 58111.72,
-          "visits": 127,
-          "rpv": 457.57,
-          "rebooked_rate": 0.584,
-          "completed_rate": 0.744,
-          "days_worked": 43,
-          "rpd": 1351.44
-        },
-        {
-          "employee": "Patricia Tavella",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 57197.67,
-          "visits": 204,
-          "rpv": 280.38,
-          "rebooked_rate": 0.8873,
-          "completed_rate": 0.6711,
-          "days_worked": 37,
-          "rpd": 1545.88
-        },
-        {
           "employee": "Alexandria Flores",
           "brand": "Esthetics Center",
           "region": "West Coast",
@@ -24687,6 +24659,20 @@
           "rpd": 1123.23
         },
         {
+          "employee": "Adriana Bolduc",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 53562.45,
+          "visits": 127,
+          "rpv": 421.75,
+          "rebooked_rate": 0.584,
+          "completed_rate": 0.744,
+          "days_worked": 43,
+          "rpd": 1245.64
+        },
+        {
           "employee": "Olivia Duncan",
           "brand": "Prive",
           "region": "East Coast",
@@ -24699,6 +24685,20 @@
           "completed_rate": 0.9771,
           "days_worked": 65,
           "rpd": 1082.77
+        },
+        {
+          "employee": "Patricia Tavella",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 52648.4,
+          "visits": 204,
+          "rpv": 258.08,
+          "rebooked_rate": 0.8873,
+          "completed_rate": 0.6711,
+          "days_worked": 37,
+          "rpd": 1422.93
         },
         {
           "employee": "Lorilee Wagner",
@@ -24762,13 +24762,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 38568.07,
+          "revenue": 34018.8,
           "visits": 49,
-          "rpv": 787.1,
+          "rpv": 694.26,
           "rebooked_rate": 0.449,
           "completed_rate": 0.7538,
           "days_worked": 19,
-          "rpd": 2029.9
+          "rpd": 1790.46
         },
         {
           "employee": "Janelle Romero-Otero",
@@ -25198,13 +25198,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 55734.76,
+          "revenue": 54345.13,
           "visits": 126,
-          "rpv": 442.34,
+          "rpv": 431.31,
           "rebooked_rate": 0.6905,
           "completed_rate": 0.586,
           "days_worked": 39,
-          "rpd": 1429.1
+          "rpd": 1393.46
         },
         {
           "employee": "Jules Lauria",
@@ -25212,13 +25212,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 61191.55,
+          "revenue": 59801.92,
           "visits": 123,
-          "rpv": 497.49,
+          "rpv": 486.19,
           "rebooked_rate": 0.6639,
           "completed_rate": 0.6354,
           "days_worked": 40,
-          "rpd": 1529.79
+          "rpd": 1495.05
         },
         {
           "employee": "Franki Gasparini",
@@ -25226,27 +25226,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 62779.92,
+          "revenue": 61390.29,
           "visits": 138,
-          "rpv": 454.93,
+          "rpv": 444.86,
           "rebooked_rate": 0.635,
           "completed_rate": 0.6171,
           "days_worked": 37,
-          "rpd": 1696.75
-        },
-        {
-          "employee": "Joy Vega",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 57739.51,
-          "visits": 141,
-          "rpv": 409.5,
-          "rebooked_rate": 0.6403,
-          "completed_rate": 0.607,
-          "days_worked": 40,
-          "rpd": 1443.49
+          "rpd": 1659.2
         },
         {
           "employee": "Nicole Teta",
@@ -25263,18 +25249,32 @@
           "rpd": 1380.35
         },
         {
+          "employee": "Joy Vega",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 56349.88,
+          "visits": 141,
+          "rpv": 399.64,
+          "rebooked_rate": 0.6403,
+          "completed_rate": 0.607,
+          "days_worked": 40,
+          "rpd": 1408.75
+        },
+        {
           "employee": "Monique Senarian",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 48903.38,
+          "revenue": 47513.75,
           "visits": 110,
-          "rpv": 444.58,
+          "rpv": 431.94,
           "rebooked_rate": 0.7727,
           "completed_rate": 0.5699,
           "days_worked": 22,
-          "rpd": 2222.88
+          "rpd": 2159.72
         },
         {
           "employee": "Carolyn Murphy",
@@ -25282,27 +25282,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 60813.43,
+          "revenue": 59423.8,
           "visits": 139,
-          "rpv": 437.51,
+          "rpv": 427.51,
           "rebooked_rate": 0.6449,
           "completed_rate": 0.6,
           "days_worked": 36,
-          "rpd": 1689.26
-        },
-        {
-          "employee": "Courtney Boulay",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 52185.53,
-          "visits": 119,
-          "rpv": 438.53,
-          "rebooked_rate": 0.6387,
-          "completed_rate": 0.6041,
-          "days_worked": 31,
-          "rpd": 1683.4
+          "rpd": 1650.66
         },
         {
           "employee": "Kimberly Minor",
@@ -25319,18 +25305,32 @@
           "rpd": 1141.3
         },
         {
+          "employee": "Courtney Boulay",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 50795.9,
+          "visits": 119,
+          "rpv": 426.86,
+          "rebooked_rate": 0.6387,
+          "completed_rate": 0.6041,
+          "days_worked": 31,
+          "rpd": 1638.58
+        },
+        {
           "employee": "Danielle Norris",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 52595.7,
+          "revenue": 51206.07,
           "visits": 109,
-          "rpv": 482.53,
+          "rpv": 469.78,
           "rebooked_rate": 0.6481,
           "completed_rate": 0.6545,
           "days_worked": 36,
-          "rpd": 1460.99
+          "rpd": 1422.39
         },
         {
           "employee": "Emily Citro",
@@ -25338,13 +25338,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 31957.58,
+          "revenue": 30567.95,
           "visits": 55,
-          "rpv": 581.05,
+          "rpv": 555.78,
           "rebooked_rate": 0.6364,
           "completed_rate": 0.5556,
           "days_worked": 23,
-          "rpd": 1389.46
+          "rpd": 1329.04
         },
         {
           "employee": "Catherina Riehl-Cawi",
@@ -25361,34 +25361,6 @@
           "rpd": 1303.77
         },
         {
-          "employee": "Adriana Bolduc",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 46105.17,
-          "visits": 85,
-          "rpv": 542.41,
-          "rebooked_rate": 0.6235,
-          "completed_rate": 0.5903,
-          "days_worked": 32,
-          "rpd": 1440.79
-        },
-        {
-          "employee": "Patricia Tavella",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 42886.07,
-          "visits": 133,
-          "rpv": 322.45,
-          "rebooked_rate": 0.8271,
-          "completed_rate": 0.5236,
-          "days_worked": 30,
-          "rpd": 1429.54
-        },
-        {
           "employee": "Alexandria Flores",
           "brand": "Esthetics Center",
           "region": "West Coast",
@@ -25403,6 +25375,20 @@
           "rpd": 923.49
         },
         {
+          "employee": "Adriana Bolduc",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 44715.54,
+          "visits": 85,
+          "rpv": 526.07,
+          "rebooked_rate": 0.6235,
+          "completed_rate": 0.5903,
+          "days_worked": 32,
+          "rpd": 1397.36
+        },
+        {
           "employee": "Olivia Duncan",
           "brand": "Prive",
           "region": "East Coast",
@@ -25415,6 +25401,20 @@
           "completed_rate": 0.6506,
           "days_worked": 43,
           "rpd": 1020.06
+        },
+        {
+          "employee": "Patricia Tavella",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 41496.44,
+          "visits": 133,
+          "rpv": 312,
+          "rebooked_rate": 0.8271,
+          "completed_rate": 0.5236,
+          "days_worked": 30,
+          "rpd": 1383.21
         },
         {
           "employee": "Lorilee Wagner",
@@ -25478,13 +25478,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 19259.83,
+          "revenue": 17870.2,
           "visits": 3,
-          "rpv": 6419.94,
+          "rpv": 5956.73,
           "rebooked_rate": 0,
           "completed_rate": 0,
           "days_worked": 2,
-          "rpd": 9629.92
+          "rpd": 8935.1
         },
         {
           "employee": "Janelle Romero-Otero",
@@ -25914,13 +25914,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 187188.62,
+          "revenue": 182679.15,
           "visits": 449,
-          "rpv": 416.9,
+          "rpv": 406.86,
           "rebooked_rate": 0.7023,
           "completed_rate": 0.6918,
           "days_worked": 124,
-          "rpd": 1509.59
+          "rpd": 1473.22
         },
         {
           "employee": "Jules Lauria",
@@ -25928,13 +25928,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 163371.59,
+          "revenue": 158862.12,
           "visits": 398,
-          "rpv": 410.48,
+          "rpv": 399.15,
           "rebooked_rate": 0.6345,
           "completed_rate": 0.7048,
           "days_worked": 109,
-          "rpd": 1498.82
+          "rpd": 1457.45
         },
         {
           "employee": "Franki Gasparini",
@@ -25942,27 +25942,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 150122.83,
+          "revenue": 145613.36,
           "visits": 379,
-          "rpv": 396.1,
+          "rpv": 384.2,
           "rebooked_rate": 0.6497,
           "completed_rate": 0.7194,
           "days_worked": 94,
-          "rpd": 1597.05
-        },
-        {
-          "employee": "Joy Vega",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 141821.29,
-          "visits": 380,
-          "rpv": 373.21,
-          "rebooked_rate": 0.6484,
-          "completed_rate": 0.7176,
-          "days_worked": 109,
-          "rpd": 1301.11
+          "rpd": 1549.08
         },
         {
           "employee": "Nicole Teta",
@@ -25979,18 +25965,32 @@
           "rpd": 1254.3
         },
         {
+          "employee": "Joy Vega",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 137311.82,
+          "visits": 380,
+          "rpv": 361.35,
+          "rebooked_rate": 0.6484,
+          "completed_rate": 0.7176,
+          "days_worked": 109,
+          "rpd": 1259.74
+        },
+        {
           "employee": "Monique Senarian",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 143810.44,
+          "revenue": 139300.97,
           "visits": 324,
-          "rpv": 443.86,
+          "rpv": 429.94,
           "rebooked_rate": 0.7233,
           "completed_rate": 0.7269,
           "days_worked": 67,
-          "rpd": 2146.42
+          "rpd": 2079.12
         },
         {
           "employee": "Carolyn Murphy",
@@ -25998,27 +25998,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 134069.55,
+          "revenue": 129560.08,
           "visits": 308,
-          "rpv": 435.29,
+          "rpv": 420.65,
           "rebooked_rate": 0.6708,
           "completed_rate": 0.7037,
           "days_worked": 84,
-          "rpd": 1596.07
-        },
-        {
-          "employee": "Courtney Boulay",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 139067.76,
-          "visits": 373,
-          "rpv": 372.84,
-          "rebooked_rate": 0.683,
-          "completed_rate": 0.725,
-          "days_worked": 96,
-          "rpd": 1448.62
+          "rpd": 1542.38
         },
         {
           "employee": "Kimberly Minor",
@@ -26035,18 +26021,32 @@
           "rpd": 1105.9
         },
         {
+          "employee": "Courtney Boulay",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 134558.29,
+          "visits": 373,
+          "rpv": 360.75,
+          "rebooked_rate": 0.683,
+          "completed_rate": 0.725,
+          "days_worked": 96,
+          "rpd": 1401.65
+        },
+        {
           "employee": "Danielle Norris",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 118714.36,
+          "revenue": 114204.89,
           "visits": 266,
-          "rpv": 446.29,
+          "rpv": 429.34,
           "rebooked_rate": 0.6628,
           "completed_rate": 0.6957,
           "days_worked": 85,
-          "rpd": 1396.64
+          "rpd": 1343.59
         },
         {
           "employee": "Emily Citro",
@@ -26054,13 +26054,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 147165.79,
+          "revenue": 142656.32,
           "visits": 362,
-          "rpv": 406.54,
+          "rpv": 394.08,
           "rebooked_rate": 0.4945,
           "completed_rate": 0.9757,
           "days_worked": 112,
-          "rpd": 1313.98
+          "rpd": 1273.72
         },
         {
           "employee": "Catherina Riehl-Cawi",
@@ -26077,34 +26077,6 @@
           "rpd": 1151.39
         },
         {
-          "employee": "Adriana Bolduc",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 112227.5,
-          "visits": 238,
-          "rpv": 471.54,
-          "rebooked_rate": 0.6297,
-          "completed_rate": 0.7912,
-          "days_worked": 85,
-          "rpd": 1320.32
-        },
-        {
-          "employee": "Patricia Tavella",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 111770.06,
-          "visits": 411,
-          "rpv": 271.95,
-          "rebooked_rate": 0.837,
-          "completed_rate": 0.6738,
-          "days_worked": 83,
-          "rpd": 1346.63
-        },
-        {
           "employee": "Alexandria Flores",
           "brand": "Esthetics Center",
           "region": "West Coast",
@@ -26119,6 +26091,20 @@
           "rpd": 1035.9
         },
         {
+          "employee": "Adriana Bolduc",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 107718.03,
+          "visits": 238,
+          "rpv": 452.6,
+          "rebooked_rate": 0.6297,
+          "completed_rate": 0.7912,
+          "days_worked": 85,
+          "rpd": 1267.27
+        },
+        {
           "employee": "Olivia Duncan",
           "brand": "Prive",
           "region": "East Coast",
@@ -26131,6 +26117,20 @@
           "completed_rate": 0.9675,
           "days_worked": 99,
           "rpd": 901.35
+        },
+        {
+          "employee": "Patricia Tavella",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 107260.59,
+          "visits": 411,
+          "rpv": 260.97,
+          "rebooked_rate": 0.837,
+          "completed_rate": 0.6738,
+          "days_worked": 83,
+          "rpd": 1292.3
         },
         {
           "employee": "Lorilee Wagner",
@@ -26194,13 +26194,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 77840.88,
+          "revenue": 73331.41,
           "visits": 125,
-          "rpv": 622.73,
+          "rpv": 586.65,
           "rebooked_rate": 0.6037,
           "completed_rate": 0.7219,
           "days_worked": 53,
-          "rpd": 1468.7
+          "rpd": 1383.61
         },
         {
           "employee": "Janelle Romero-Otero",
@@ -26630,13 +26630,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 143710.76,
+          "revenue": 137771.85,
           "visits": 341,
-          "rpv": 421.44,
+          "rpv": 404.02,
           "rebooked_rate": 0.6735,
           "completed_rate": 0.677,
           "days_worked": 96,
-          "rpd": 1496.99
+          "rpd": 1435.12
         },
         {
           "employee": "Jules Lauria",
@@ -26644,13 +26644,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 135649.81,
+          "revenue": 129710.9,
           "visits": 295,
-          "rpv": 459.83,
+          "rpv": 439.7,
           "rebooked_rate": 0.6328,
           "completed_rate": 0.6521,
           "days_worked": 90,
-          "rpd": 1507.22
+          "rpd": 1441.23
         },
         {
           "employee": "Franki Gasparini",
@@ -26658,27 +26658,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 143177.7,
+          "revenue": 137238.79,
           "visits": 344,
-          "rpv": 416.21,
+          "rpv": 398.95,
           "rebooked_rate": 0.6364,
           "completed_rate": 0.6792,
           "days_worked": 81,
-          "rpd": 1767.63
-        },
-        {
-          "employee": "Joy Vega",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 129009.62,
-          "visits": 330,
-          "rpv": 390.94,
-          "rebooked_rate": 0.616,
-          "completed_rate": 0.6603,
-          "days_worked": 92,
-          "rpd": 1402.28
+          "rpd": 1694.31
         },
         {
           "employee": "Nicole Teta",
@@ -26695,18 +26681,32 @@
           "rpd": 1358.65
         },
         {
+          "employee": "Joy Vega",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 123070.71,
+          "visits": 330,
+          "rpv": 372.94,
+          "rebooked_rate": 0.616,
+          "completed_rate": 0.6603,
+          "days_worked": 92,
+          "rpd": 1337.73
+        },
+        {
           "employee": "Monique Senarian",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 124332.64,
+          "revenue": 118393.73,
           "visits": 286,
-          "rpv": 434.73,
+          "rpv": 413.96,
           "rebooked_rate": 0.7327,
           "completed_rate": 0.647,
           "days_worked": 61,
-          "rpd": 2038.24
+          "rpd": 1940.88
         },
         {
           "employee": "Carolyn Murphy",
@@ -26714,27 +26714,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 132686.43,
+          "revenue": 126747.52,
           "visits": 314,
-          "rpv": 422.57,
+          "rpv": 403.65,
           "rebooked_rate": 0.6689,
           "completed_rate": 0.6437,
           "days_worked": 82,
-          "rpd": 1618.13
-        },
-        {
-          "employee": "Courtney Boulay",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 124111.14,
-          "visits": 322,
-          "rpv": 385.44,
-          "rebooked_rate": 0.6636,
-          "completed_rate": 0.6914,
-          "days_worked": 82,
-          "rpd": 1513.55
+          "rpd": 1545.7
         },
         {
           "employee": "Kimberly Minor",
@@ -26751,18 +26737,32 @@
           "rpd": 1098.41
         },
         {
+          "employee": "Courtney Boulay",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 118172.23,
+          "visits": 322,
+          "rpv": 366.99,
+          "rebooked_rate": 0.6636,
+          "completed_rate": 0.6914,
+          "days_worked": 82,
+          "rpd": 1441.12
+        },
+        {
           "employee": "Danielle Norris",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 115554.57,
+          "revenue": 109615.66,
           "visits": 252,
-          "rpv": 458.55,
+          "rpv": 434.98,
           "rebooked_rate": 0.6613,
           "completed_rate": 0.6868,
           "days_worked": 81,
-          "rpd": 1426.6
+          "rpd": 1353.28
         },
         {
           "employee": "Emily Citro",
@@ -26770,13 +26770,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 80929.49,
+          "revenue": 74990.58,
           "visits": 182,
-          "rpv": 444.67,
+          "rpv": 412.04,
           "rebooked_rate": 0.522,
           "completed_rate": 0.8342,
           "days_worked": 69,
-          "rpd": 1172.89
+          "rpd": 1086.82
         },
         {
           "employee": "Catherina Riehl-Cawi",
@@ -26793,34 +26793,6 @@
           "rpd": 1260.96
         },
         {
-          "employee": "Adriana Bolduc",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 104216.89,
-          "visits": 212,
-          "rpv": 491.59,
-          "rebooked_rate": 0.5998,
-          "completed_rate": 0.6824,
-          "days_worked": 75,
-          "rpd": 1389.56
-        },
-        {
-          "employee": "Patricia Tavella",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 100083.74,
-          "visits": 337,
-          "rpv": 296.98,
-          "rebooked_rate": 0.8635,
-          "completed_rate": 0.6129,
-          "days_worked": 67,
-          "rpd": 1493.79
-        },
-        {
           "employee": "Alexandria Flores",
           "brand": "Esthetics Center",
           "region": "West Coast",
@@ -26835,6 +26807,20 @@
           "rpd": 1043.34
         },
         {
+          "employee": "Adriana Bolduc",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 98277.98,
+          "visits": 212,
+          "rpv": 463.58,
+          "rebooked_rate": 0.5998,
+          "completed_rate": 0.6824,
+          "days_worked": 75,
+          "rpd": 1310.37
+        },
+        {
           "employee": "Olivia Duncan",
           "brand": "Prive",
           "region": "East Coast",
@@ -26847,6 +26833,20 @@
           "completed_rate": 0.8402,
           "days_worked": 108,
           "rpd": 1057.8
+        },
+        {
+          "employee": "Patricia Tavella",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 94144.83,
+          "visits": 337,
+          "rpv": 279.36,
+          "rebooked_rate": 0.8635,
+          "completed_rate": 0.6129,
+          "days_worked": 67,
+          "rpd": 1405.15
         },
         {
           "employee": "Lorilee Wagner",
@@ -26910,13 +26910,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 57827.9,
+          "revenue": 51888.99,
           "visits": 52,
-          "rpv": 1112.07,
+          "rpv": 997.87,
           "rebooked_rate": 0.4231,
           "completed_rate": 0.7104,
           "days_worked": 21,
-          "rpd": 2753.71
+          "rpd": 2470.9
         },
         {
           "employee": "Janelle Romero-Otero",
@@ -27346,13 +27346,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 330899.38,
+          "revenue": 320451.01,
           "visits": 790,
-          "rpv": 418.86,
+          "rpv": 405.63,
           "rebooked_rate": 0.6899,
           "completed_rate": 0.6854,
           "days_worked": 220,
-          "rpd": 1504.09
+          "rpd": 1456.6
         },
         {
           "employee": "Jules Lauria",
@@ -27360,13 +27360,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 299021.4,
+          "revenue": 288573.03,
           "visits": 693,
-          "rpv": 431.49,
+          "rpv": 416.41,
           "rebooked_rate": 0.6338,
           "completed_rate": 0.6824,
           "days_worked": 199,
-          "rpd": 1502.62
+          "rpd": 1450.12
         },
         {
           "employee": "Franki Gasparini",
@@ -27374,27 +27374,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 293300.53,
+          "revenue": 282852.16,
           "visits": 723,
-          "rpv": 405.67,
+          "rpv": 391.22,
           "rebooked_rate": 0.6434,
           "completed_rate": 0.7003,
           "days_worked": 175,
-          "rpd": 1676
-        },
-        {
-          "employee": "Joy Vega",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 270830.91,
-          "visits": 710,
-          "rpv": 381.45,
-          "rebooked_rate": 0.6333,
-          "completed_rate": 0.6909,
-          "days_worked": 201,
-          "rpd": 1347.42
+          "rpd": 1616.3
         },
         {
           "employee": "Nicole Teta",
@@ -27411,18 +27397,32 @@
           "rpd": 1301.96
         },
         {
+          "employee": "Joy Vega",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 260382.54,
+          "visits": 710,
+          "rpv": 366.74,
+          "rebooked_rate": 0.6333,
+          "completed_rate": 0.6909,
+          "days_worked": 201,
+          "rpd": 1295.44
+        },
+        {
           "employee": "Monique Senarian",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 268143.08,
+          "revenue": 257694.71,
           "visits": 610,
-          "rpv": 439.58,
+          "rpv": 422.45,
           "rebooked_rate": 0.7277,
           "completed_rate": 0.6894,
           "days_worked": 128,
-          "rpd": 2094.87
+          "rpd": 2013.24
         },
         {
           "employee": "Carolyn Murphy",
@@ -27430,27 +27430,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 266755.98,
+          "revenue": 256307.61,
           "visits": 622,
-          "rpv": 428.87,
+          "rpv": 412.07,
           "rebooked_rate": 0.6698,
           "completed_rate": 0.6734,
           "days_worked": 166,
-          "rpd": 1606.96
-        },
-        {
-          "employee": "Courtney Boulay",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 263178.9,
-          "visits": 695,
-          "rpv": 378.67,
-          "rebooked_rate": 0.674,
-          "completed_rate": 0.7094,
-          "days_worked": 178,
-          "rpd": 1478.53
+          "rpd": 1544.02
         },
         {
           "employee": "Kimberly Minor",
@@ -27467,18 +27453,32 @@
           "rpd": 1102.45
         },
         {
+          "employee": "Courtney Boulay",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 252730.53,
+          "visits": 695,
+          "rpv": 363.64,
+          "rebooked_rate": 0.674,
+          "completed_rate": 0.7094,
+          "days_worked": 178,
+          "rpd": 1419.83
+        },
+        {
           "employee": "Danielle Norris",
           "brand": "RN Esthetics",
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 234268.93,
+          "revenue": 223820.56,
           "visits": 518,
-          "rpv": 452.26,
+          "rpv": 432.09,
           "rebooked_rate": 0.6621,
           "completed_rate": 0.6914,
           "days_worked": 166,
-          "rpd": 1411.26
+          "rpd": 1348.32
         },
         {
           "employee": "Emily Citro",
@@ -27486,13 +27486,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 228095.28,
+          "revenue": 217646.91,
           "visits": 544,
-          "rpv": 419.29,
+          "rpv": 400.09,
           "rebooked_rate": 0.5037,
           "completed_rate": 0.9284,
           "days_worked": 181,
-          "rpd": 1260.19
+          "rpd": 1202.47
         },
         {
           "employee": "Catherina Riehl-Cawi",
@@ -27509,34 +27509,6 @@
           "rpd": 1202.52
         },
         {
-          "employee": "Adriana Bolduc",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 216444.39,
-          "visits": 450,
-          "rpv": 480.99,
-          "rebooked_rate": 0.6156,
-          "completed_rate": 0.74,
-          "days_worked": 160,
-          "rpd": 1352.78
-        },
-        {
-          "employee": "Patricia Tavella",
-          "brand": "RN Esthetics",
-          "region": "East Coast",
-          "department": "Estheticians - Facialists",
-          "partner": false,
-          "revenue": 211853.8,
-          "visits": 748,
-          "rpv": 283.23,
-          "rebooked_rate": 0.8489,
-          "completed_rate": 0.6463,
-          "days_worked": 150,
-          "rpd": 1412.36
-        },
-        {
           "employee": "Alexandria Flores",
           "brand": "Esthetics Center",
           "region": "West Coast",
@@ -27551,6 +27523,20 @@
           "rpd": 1039.06
         },
         {
+          "employee": "Adriana Bolduc",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 205996.02,
+          "visits": 450,
+          "rpv": 457.77,
+          "rebooked_rate": 0.6156,
+          "completed_rate": 0.74,
+          "days_worked": 160,
+          "rpd": 1287.48
+        },
+        {
           "employee": "Olivia Duncan",
           "brand": "Prive",
           "region": "East Coast",
@@ -27563,6 +27549,20 @@
           "completed_rate": 0.8968,
           "days_worked": 207,
           "rpd": 982.98
+        },
+        {
+          "employee": "Patricia Tavella",
+          "brand": "RN Esthetics",
+          "region": "East Coast",
+          "department": "Estheticians - Facialists",
+          "partner": false,
+          "revenue": 201405.43,
+          "visits": 748,
+          "rpv": 269.26,
+          "rebooked_rate": 0.8489,
+          "completed_rate": 0.6463,
+          "days_worked": 150,
+          "rpd": 1342.7
         },
         {
           "employee": "Lorilee Wagner",
@@ -27626,13 +27626,13 @@
           "region": "East Coast",
           "department": "Estheticians - Facialists",
           "partner": false,
-          "revenue": 135668.78,
+          "revenue": 125220.41,
           "visits": 177,
-          "rpv": 766.49,
+          "rpv": 707.46,
           "rebooked_rate": 0.5507,
           "completed_rate": 0.7185,
           "days_worked": 74,
-          "rpd": 1833.36
+          "rpd": 1692.17
         },
         {
           "employee": "Janelle Romero-Otero",
